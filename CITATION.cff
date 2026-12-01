@@ -40,7 +40,6 @@ keywords:
   - HL7 FHIR
   - drug shortage
   - conformance testing
-# Fill in after the Zenodo release (use the VERSION DOI, not the concept DOI):
-# doi: 10.5281/zenodo.XXXXXXX
-# date-released: YYYY-MM-DD
-# repository-code: "https://github.com/<account>/<repository>"
+doi: 10.5281/zenodo.24706347
+date-released: "2026-12-01"
+repository-code: "https://github.com/devsalimsulaiman/RG-CDSS"

@@ -1,6 +1,6 @@
 # RG-CDSS — Dual-Layer Knowledge Graph & Resource-Gated Sepsis Decision Support (reference implementation)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) <!-- replace XXXXXXX after the Zenodo release -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24706347.svg)](https://doi.org/10.5281/zenodo.24706347)
 Version **1.5.0** · Python ≥ 3.10 · MIT licence
 
 Companion software for the manuscript *A Dual-Layer Knowledge Graph and HL7 FHIR-Aligned Architecture for Resource-Aware Sepsis
@@ -117,7 +117,7 @@ equivalence (vasopressin and epinephrine are add-on agents in SSC 2026). Point `
 
 Please cite the archived version (see `CITATION.cff`):
 
-> Sulaiman SL, Che Lah NS, Haron NS, Garba A, Sulaiman AB, Adamu S, Mamman H. DL-KG & Resource-Gated Sepsis CDSS (RG-CDSS): reference implementation, version 1.5.0. Zenodo; 2026. doi:10.5281/zenodo.XXXXXXX
+> Sulaiman SL, Che Lah NS, Haron NS, Garba A, Sulaiman AB, Adamu S, Mamman H. DL-KG & Resource-Gated Sepsis CDSS (RG-CDSS): reference implementation, version 1.5.0. Zenodo; 2026. doi:10.5281/zenodo.24706347
 
 ## Licence
 

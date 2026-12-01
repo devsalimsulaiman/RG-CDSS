@@ -1,0 +1,12 @@
+Latency lines of verify_extras.py runs 2-5 (v1.5.0, same laptop and environment as verify_extras_run.txt = run 1), 2026-12-01.
+Only the section-4 summary lines were exported (findstr); all other sections are deterministic and identical to run 1.
+Environment: Intel(R) Core(TM) i7-6500U CPU @ 2.50GHz, 12 GB RAM, Windows 11 (build 22621), Python 3.13.2 (NumPy 2.5.5, pandas 3.1.1, NetworkX 3.7)
+
+verify_run2.txt:   4a headline (walkthrough, n = 2000, no warm-up): median 0.076 ms | p95 0.077 ms | max 0.125 ms | mean 0.076 ms | sd 0.003 ms
+verify_run2.txt:   4b supplementary (12 canonical cases x 10,000 reps after 500 warm-up, pooled n = 120000): median 0.058 ms | p95 0.081 ms | max 0.600 ms | per-case medians 0.032-0.080 ms
+verify_run3.txt:   4a headline (walkthrough, n = 2000, no warm-up): median 0.071 ms | p95 0.076 ms | max 0.145 ms | mean 0.072 ms | sd 0.003 ms
+verify_run3.txt:   4b supplementary (12 canonical cases x 10,000 reps after 500 warm-up, pooled n = 120000): median 0.058 ms | p95 0.077 ms | max 0.334 ms | per-case medians 0.033-0.075 ms
+verify_run4.txt:   4a headline (walkthrough, n = 2000, no warm-up): median 0.075 ms | p95 0.126 ms | max 0.220 ms | mean 0.090 ms | sd 0.024 ms
+verify_run4.txt:   4b supplementary (12 canonical cases x 10,000 reps after 500 warm-up, pooled n = 120000): median 0.069 ms | p95 0.127 ms | max 1.152 ms | per-case medians 0.035-0.078 ms
+verify_run5.txt:   4a headline (walkthrough, n = 2000, no warm-up): median 0.071 ms | p95 0.073 ms | max 0.139 ms | mean 0.072 ms | sd 0.006 ms
+verify_run5.txt:   4b supplementary (12 canonical cases x 10,000 reps after 500 warm-up, pooled n = 120000): median 0.059 ms | p95 0.078 ms | max 0.663 ms | per-case medians 0.033-0.075 ms

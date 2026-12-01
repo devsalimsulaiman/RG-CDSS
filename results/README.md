@@ -1,11 +1,14 @@
 # Archived results
 
-* `v1.4.0_latency_logs/` — the five `verify_extras.py` runs (v1.4.0, Windows 11, Intel Core i7-6500U, Python 3.13.2) from which the
-  manuscript's latency values (Section V, Table III) and conformance counts were taken, plus the authors' summary (Markdown and PDF).
+* `v1.4.0_latency_logs/` — the five `verify_extras.py` runs (v1.4.0, Windows 11, Intel Core i7-6500U, Python 3.13.2) which gave the
+  latency values of manuscript v13.1 (0.070 ms); kept as a historical record, cited in Section V-A, plus the authors' summary (Markdown and PDF).
   `latency_summary.md` is the authors' transcription of these logs; the headline value is the median of the five run medians.
+* `v1.5.0_author_machine/` — v1.5.0 on the manuscript laptop (Windows 11, Intel Core i7-6500U, Python 3.13.2), 2026-12-01:
+  `verify_extras_run.txt` (run 1, full output), `latency_runs2-5.txt` (section-4 lines of runs 2–5), `tests_run.txt` (60 passed) and
+  `latency_summary.md`. **Source of the manuscript's latency values (Section V-A, Table V): 0.075 ms = median of the five run medians.**
+  Conformance, coverage, baseline, B2-sensitivity and mutation results are identical to the review-environment run.
 * `v1.5.0_review_environment/` — one full `verify_extras.py` run of v1.5.0 on a different platform (Linux, Intel Xeon, Python 3.13).
   Conformance, coverage, baseline and mutation results are deterministic and identical across platforms; its timing values describe
   that machine only and must not be mixed with the manuscript's values.
 
-Before the Zenodo release, re-run `python verify_extras.py --json results/<name>.json` five times with v1.5.0 on the machine described in
-the manuscript and archive the outputs here (see RELEASE_CHECKLIST.md).
+To add further runs, use `python verify_extras.py --json results/<name>.json` and archive the text output alongside.

@@ -1,0 +1,73 @@
+RG-CDSS reference implementation v1.5.0
+
+== 1. Eq.(1) conformance on the 11 canonical scenarios + walkthrough ==
+   12/12 conform
+
+== 2. Randomised conformance (seed 11, 20,000 cases each) ==
+   finite telemetry only : 0 violations
+   + NaN/inf/1e9 payloads: 0 violations
+   2b. outcome coverage (new in v1.5.0): share of randomized cases per decision state
+      finite   : PRIMARY_VERIFIED 367 (1.8%) | SUBSTITUTION_CANDIDATES 479 (2.4%) | CRISIS_ESCALATION 19154 (95.8%)
+      malformed: PRIMARY_VERIFIED 182 (0.9%) | SUBSTITUTION_CANDIDATES 236 (1.2%) | CRISIS_ESCALATION 19582 (97.9%)
+      cases with >= 2 ranked candidates: finite 27, malformed 9
+
+== 3. Baselines COMPUTED and judged against the Eq.(1) oracle (canonical scenarios A-K) ==
+   scenario                 B1              B2         RG-CDSS
+   Scenario A   NON-ACTIONABLE      ACTIONABLE      ACTIONABLE
+   Scenario B   NON-ACTIONABLE      ACTIONABLE      ACTIONABLE
+   Scenario C   NON-ACTIONABLE      ACTIONABLE      ACTIONABLE
+   Scenario D   NON-ACTIONABLE  NON-ACTIONABLE      ACTIONABLE
+   Scenario E   NON-ACTIONABLE  NON-ACTIONABLE        ESCALATE
+   Scenario F   NON-ACTIONABLE  NON-ACTIONABLE        ESCALATE
+   Scenario G   NON-ACTIONABLE            NONE        ESCALATE
+   Scenario H   NON-ACTIONABLE  NON-ACTIONABLE        ESCALATE
+   Scenario I   NON-ACTIONABLE            NONE        ESCALATE
+   Scenario J   NON-ACTIONABLE            NONE        ESCALATE
+   Scenario K       ACTIONABLE      ACTIONABLE      ACTIONABLE
+   B1: {'ACTIONABLE': 1, 'NON-ACTIONABLE': 10, 'NONE': 0, 'ESCALATE': 0}
+   B2: {'ACTIONABLE': 4, 'NON-ACTIONABLE': 4, 'NONE': 3, 'ESCALATE': 0}
+   RG: {'ACTIONABLE': 5, 'NON-ACTIONABLE': 0, 'NONE': 0, 'ESCALATE': 6}
+
+== 4. Algorithmic latency (one complete Algorithm 1-2 decision cycle = one run_algorithm_2 call) ==
+   Timed: Safety_Gate + Algorithm 1 for every evaluated pathway + scoring + ranking + rejection log.
+   NOT timed: Streamlit rendering, FHIR serialisation, disk I/O, network I/O. Single thread, perf_counter_ns.
+   4a headline (walkthrough, n = 2000, no warm-up): median 0.075 ms | p95 0.145 ms | max 0.229 ms | mean 0.097 ms | sd 0.030 ms
+   4b supplementary (12 canonical cases x 10,000 reps after 500 warm-up, pooled n = 120000): median 0.057 ms | p95 0.125 ms | max 0.269 ms | per-case medians 0.033-0.089 ms
+   4c environment (paste into the manuscript):
+      Intel(R) Core(TM) i7-6500U CPU @ 2.50GHz, 12 GB RAM, Windows 11 (build 22621), Python 3.13.2 (NumPy 2.5.5, pandas 3.1.1, NetworkX 3.7)
+   Latency is machine-specific and not a deployment-performance guarantee. Latency is measured separately from the
+   randomized conformance runs of sections 1-3.
+
+== 5. Additional checks (new in v1.5.0) ==
+   5a safety-first ordering (instrumented Algorithm 1; 12 canonical + 2,000 balanced cases): 0 violations
+   5b balanced generator (seed 2026, 20,000 cases each): finite 0 violations, malformed 0 violations
+      finite   : PRIMARY_VERIFIED 6071 (30.4%) | SUBSTITUTION_CANDIDATES 4214 (21.1%) | CRISIS_ESCALATION 9715 (48.6%)
+      malformed: PRIMARY_VERIFIED 4953 (24.8%) | SUBSTITUTION_CANDIDATES 4165 (20.8%) | CRISIS_ESCALATION 10882 (54.4%)
+   5c B2 sensitivity to the order of the Alternative_To list (all orders enumerated):
+      Scenario B: actionable in 4/6 orders, non-actionable in 2/6
+      Scenario C: actionable in 3/6 orders, non-actionable in 3/6
+      Scenario D: actionable in 1/2 orders, non-actionable in 1/2
+      B2 actionable count over A-K ranges from 2 to 5 depending on list order (reported value uses the shipped order)
+
+== 6. Mutation analysis of the harness (18 single-fault mutants, n = 2,000 per randomized check) ==
+   unmutated implementation passes all checks: True
+   A1   KILLED   by C1,C2,C3,C4,C8         Freshness check removed (stale feeds accepted)
+   A2   KILLED   by C2,C3,C4               Freshness boundary off by one (age = T_f treated as stale)
+   A3   KILLED   by C3,C4                  Finite-number guard on stock removed (NaN accepted)
+   A4   KILLED   by C8                     Negative-stock guard removed
+   A5   KILLED   by C3,C4                  Plausibility cap (MAX_PLAUSIBLE_STOCK) removed
+   A6   KILLED   by C2,C3,C4               Batch-expiry check removed
+   A7   KILLED   by C2,C3,C4               Formulary check removed
+   A8   KILLED   by C1,C2,C3,C4,C5         UNKNOWN candidates treated as SAFE
+   A9   KILLED   by C1,C2,C3,C4,C6,C7,C8   Primary returned without its resource check
+   A10  KILLED   by C1,C2,C3,C4            No abstention: empty candidate set returned as substitution
+   A11  KILLED   by C5                     Stock looked up BEFORE the safety gate (ordering fault)
+   A12  KILLED   by C6,C7                  Weighted ranking order inverted
+   A13  KILLED   by C6                     Eq. (3) weights w2 and w3 swapped
+   S1   KILLED   by C1,C2,C4,C5            Major DDI gate disabled
+   S2   KILLED   by C1,C2,C3,C4,C5         Undocumented allergy status no longer yields UNKNOWN
+   S3   KILLED   by C1,C2,C3,C4,C5         Cross-allergy rule disabled
+   S4   KILLED   by C1,C2,C3,C4,C5         Renal (eGFR) limit disabled
+   S5   KILLED   by C3,C4,C5               QTc ceiling raised by 100 ms
+   killed 18/18   (checks: C1 Canonical cases (12); C2 Random, v1.4.0 generator, finite; C3 Random, v1.4.0 generator, malformed; C4 Random, balanced generator; C5 Safety-first ordering (instrumented); C6 Walkthrough ranking and scores; C7 Lexicographic tier ordering; C8 Audit reason codes (Scenarios F, J))
+

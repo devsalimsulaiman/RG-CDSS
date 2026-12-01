@@ -34,7 +34,13 @@ canonical results, randomized conformance counts and baseline counts are identic
   JSON export).
 - Scenarios page: horizontal stacked outcome chart, KPI tiles, B2 order-sensitivity table.
 - Knowledge graph: wrapped resource labels (no overlap), PNG export hint.
-- About page: citation with DOI placeholder.
+- About page: citation with the Zenodo DOI.
+
+### Post-release metadata (no code change, no new release)
+- Zenodo version DOI 10.5281/zenodo.24706347 added to README (badge and citation), CITATION.cff (`doi`, `date-released`,
+  `repository-code`) and the About page.
+- Archived the authors' five v1.5.0 runs on the manuscript laptop in `results/v1.5.0_author_machine/` (all deterministic results
+  identical to the review-environment run; latency summary = manuscript Table V, 0.075 ms).
 
 ## 1.4.0 — V13 reference implementation
 Side-menu navigation with settings dialog, persistent what-if edits, safety-logic hardening, tier configuration file, Windows installer.

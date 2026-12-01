@@ -1,5 +1,8 @@
 # Release checklist: v1.5.0 → GitHub → Zenodo DOI → manuscript
 
+> **Status (2026-12-01):** v1.5.0 released on Zenodo, version DOI 10.5281/zenodo.24706347 (repository devsalimsulaiman/RG-CDSS).
+> Steps 1–6 are done; DOI inserted in README, CITATION.cff, the About page and the manuscript. Remaining: step 8 after acceptance.
+
 The manuscript, the repository and the Zenodo record must name the same version (**1.5.0**, file `VERSION`).
 
 1. **Decide the licence.** `LICENSE` ships as MIT. Confirm with your institution (UTP intellectual-property policy) or replace it

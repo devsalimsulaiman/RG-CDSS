@@ -5,7 +5,7 @@ import streamlit as st
 
 from rgcdss.ui import components as C
 
-DOI_PLACEHOLDER = "10.5281/zenodo.XXXXXXX"
+DOI = "10.5281/zenodo.24706347"
 
 
 def render(ctx) -> None:
@@ -37,6 +37,6 @@ def render(ctx) -> None:
                     "archived v1.4.0 latency logs in `results/`.")
         st.markdown(C.section("How to cite"), unsafe_allow_html=True)
         st.markdown(f"Sulaiman SL, Che Lah NS, Haron NS, Garba A, Sulaiman AB, Adamu S, Mamman H. *DL-KG & Resource-Gated Sepsis CDSS (RG-CDSS): reference "
-                    f"implementation*, version {ctx.version}. Zenodo; 2026. doi:{DOI_PLACEHOLDER} *(DOI assigned on release)*.")
+                    f"implementation*, version {ctx.version}. Zenodo; 2026. [doi:{DOI}](https://doi.org/{DOI}).")
         st.caption("Companion manuscript: A Dual-Layer Knowledge Graph and HL7 FHIR-Aligned Architecture for Resource-Aware Sepsis "
                    "Decision Support (formal specification, reference implementation and conformance verification).")
