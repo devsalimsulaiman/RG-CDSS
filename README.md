@@ -4,7 +4,7 @@
 Version **1.5.0** · Python ≥ 3.10 · MIT licence
 
 Companion software for the manuscript *A Dual-Layer Knowledge Graph and HL7 FHIR-Aligned Architecture for Resource-Aware Sepsis
-Decision Support: Formal Specification, Reference Implementation and Conformance Verification* (Sulaiman, Che Lah, Garba, Sulaiman).
+Decision Support: Formal Specification, Reference Implementation and Conformance Verification* (Sulaiman, Che Lah, Haron, Garba, Sulaiman, Adamu, Mamman).
 
 > **Not for clinical use.** This is a research prototype for specification verification. It uses synthetic patients and inventory and
 > illustrative, institution-configurable rules. It is not a medical device, is not connected to any EHR or pharmacy system, and has
@@ -117,7 +117,7 @@ equivalence (vasopressin and epinephrine are add-on agents in SSC 2026). Point `
 
 Please cite the archived version (see `CITATION.cff`):
 
-> Sulaiman SL, Che Lah NS, Garba A, Sulaiman AB. DL-KG & Resource-Gated Sepsis CDSS (RG-CDSS): reference implementation, version 1.5.0. Zenodo; 2026. doi:10.5281/zenodo.XXXXXXX
+> Sulaiman SL, Che Lah NS, Haron NS, Garba A, Sulaiman AB, Adamu S, Mamman H. DL-KG & Resource-Gated Sepsis CDSS (RG-CDSS): reference implementation, version 1.5.0. Zenodo; 2026. doi:10.5281/zenodo.XXXXXXX
 
 ## Licence
 

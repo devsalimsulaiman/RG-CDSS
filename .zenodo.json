@@ -6,8 +6,11 @@
   "creators": [
     {"name": "Sulaiman, Salim Liman", "affiliation": "Universiti Teknologi PETRONAS", "orcid": "0009-0006-0130-995X"},
     {"name": "Che Lah, Nur Syadhila", "affiliation": "Universiti Teknologi PETRONAS"},
+    {"name": "Haron, Nazleeni Samiha", "affiliation": "Universiti Teknologi PETRONAS"},
     {"name": "Garba, Aliyu", "affiliation": "Universiti Teknologi PETRONAS; Ahmadu Bello University"},
-    {"name": "Sulaiman, Abdullahi Babamini", "affiliation": "Federal Medical Centre, Bida"}
+    {"name": "Sulaiman, Abdullahi Babamini", "affiliation": "Federal Medical Centre, Bida"},
+    {"name": "Adamu, Shamsuddeen", "affiliation": "Universiti Teknologi PETRONAS"},
+    {"name": "Mamman, Hussaini", "affiliation": "Universiti Teknologi PETRONAS"}
   ],
   "keywords": ["sepsis", "clinical decision support", "knowledge graph", "HL7 FHIR", "drug shortage", "conformance testing", "research software"],
   "license": "MIT",

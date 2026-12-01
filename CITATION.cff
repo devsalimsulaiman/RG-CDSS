@@ -12,12 +12,21 @@ authors:
   - family-names: Che Lah
     given-names: Nur Syadhila
     affiliation: "Department of Computing, Universiti Teknologi PETRONAS, Malaysia"
+  - family-names: Haron
+    given-names: Nazleeni Samiha
+    affiliation: "Department of Computing, Universiti Teknologi PETRONAS, Malaysia"
   - family-names: Garba
     given-names: Aliyu
     affiliation: "Department of Computing, Universiti Teknologi PETRONAS, Malaysia; Department of Computer Science, Ahmadu Bello University, Nigeria"
   - family-names: Sulaiman
     given-names: Abdullahi Babamini
     affiliation: "Department of Obstetrics and Gynecology, Federal Medical Centre, Bida, Nigeria"
+  - family-names: Adamu
+    given-names: Shamsuddeen
+    affiliation: "Department of Computing, Universiti Teknologi PETRONAS, Malaysia"
+  - family-names: Mamman
+    given-names: Hussaini
+    affiliation: "Department of Computing, Universiti Teknologi PETRONAS, Malaysia"
 abstract: >-
   Non-clinical reference implementation of a resource-gated, safety-first sepsis decision-support
   specification: a dual-layer knowledge graph (patient safety state and time-stamped operational
