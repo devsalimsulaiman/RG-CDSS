@@ -1,0 +1,7 @@
+# Minimum supported versions (Python >= 3.10). For an exact, tested environment use requirements-lock.txt.
+streamlit>=1.40.0
+networkx>=3.2.1
+pandas>=2.1.0
+numpy>=1.26.0
+plotly>=5.18.0
+pytest>=8.0.0

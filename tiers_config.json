@@ -1,0 +1,18 @@
+{
+  "status": "PLACEHOLDER - illustrative values chosen by the authors. They are NOT derived from the Surviving Sepsis Campaign guideline, the ASHP shortage guidance or any other source, and they are NOT clinical recommendations. A local P&T / antimicrobial-stewardship committee must set and version-control them before any real use.",
+  "meaning": "G_rank in [0, 1]: P&T-configured contingency tier used in Eq. (3) when ranking safe, executable substitutes (higher = preferred within a substitution set). It does not imply guideline equivalence between agents.",
+  "tiers": {
+    "PW_NE": 1.00,
+    "PW_VASO": 1.00,
+    "PW_EPI": 0.60,
+    "PW_DOPA": 0.30,
+    "PW_PIPTAZO": 1.00,
+    "PW_CEFEPIME": 1.00,
+    "PW_AMOXCLAV": 0.60,
+    "PW_MEROPENEM": 1.00,
+    "PW_GENTAMICIN": 0.60,
+    "PW_CAZ_AVI": 1.00,
+    "PW_LEVOFLOX": 0.60,
+    "PW_AZTREONAM": 1.00
+  }
+}

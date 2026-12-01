@@ -1,0 +1,20 @@
+[theme]
+base = "light"
+primaryColor = "#0F766E"
+backgroundColor = "#F4F7F9"
+secondaryBackgroundColor = "#EAF1F4"
+textColor = "#1F2A37"
+font = "sans serif"
+
+# Teal side menu (recent Streamlit releases; older releases fall back to the CSS in rgcdss/ui/theme.py)
+[theme.sidebar]
+backgroundColor = "#0F766E"
+secondaryBackgroundColor = "#0A5650"
+textColor = "#FFFFFF"
+primaryColor = "#FFFFFF"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"

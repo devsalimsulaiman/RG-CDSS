@@ -1,0 +1,17 @@
+{
+  "upload_type": "software",
+  "title": "DL-KG & Resource-Gated Sepsis CDSS (RG-CDSS): reference implementation",
+  "version": "1.5.0",
+  "description": "<p>Non-clinical reference implementation accompanying the manuscript <i>A Dual-Layer Knowledge Graph and HL7 FHIR-Aligned Architecture for Resource-Aware Sepsis Decision Support: Formal Specification, Reference Implementation and Conformance Verification</i>.</p><p>Contents: decision logic (tri-state safety gate, Algorithms 1-2, Eq. 3 ranking, abstention and escalation), FHIR-style R4 audit bundle, 12 canonical cases, verification harness (independent resource-mask oracle, seeded randomized conformance, coverage report, safety-first ordering check, B2 order-sensitivity, mutation analysis), latency protocol, archived latency logs and a Streamlit interface.</p><p><b>Not a medical device. Synthetic data and illustrative rules only; must not be used for clinical decision-making.</b></p>",
+  "creators": [
+    {"name": "Sulaiman, Salim Liman", "affiliation": "Universiti Teknologi PETRONAS", "orcid": "0009-0006-0130-995X"},
+    {"name": "Che Lah, Nur Syadhila", "affiliation": "Universiti Teknologi PETRONAS"},
+    {"name": "Garba, Aliyu", "affiliation": "Universiti Teknologi PETRONAS; Ahmadu Bello University"},
+    {"name": "Sulaiman, Abdullahi Babamini", "affiliation": "Federal Medical Centre, Bida"}
+  ],
+  "keywords": ["sepsis", "clinical decision support", "knowledge graph", "HL7 FHIR", "drug shortage", "conformance testing", "research software"],
+  "license": "MIT",
+  "access_right": "open",
+  "language": "eng",
+  "notes": "Research prototype for specification verification only. Tier values, interaction rules and thresholds are the authors' illustrative placeholders and are not clinical recommendations."
+}

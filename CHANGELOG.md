@@ -1,0 +1,40 @@
+# Changelog
+
+## 1.5.0 — 2026-11-30 (pre-submission review release)
+
+Decision logic (`safety.py`, `algorithms.py`, scenario definitions, tier values) is **functionally unchanged** from 1.4.0: all
+canonical results, randomized conformance counts and baseline counts are identical (verified by re-running `verify_extras.py`).
+
+### Structure
+- Source moved into the `rgcdss/` package (`schema`, `safety`, `algorithms`, `fhir`, `scenarios`, `tiers`, `report`, `latency`,
+  `verification`, `mutation`, `ui/`); tests moved to `tests/`; `app.py` reduced from 1,047 lines to a 280-line entry point plus
+  one module per page.
+- Added `pyproject.toml`, `requirements-lock.txt` (exact tested versions), MIT `LICENSE`, `.zenodo.json`, updated `CITATION.cff`,
+  GitHub Actions CI (Python 3.10–3.13), `run_app.sh`, `results/` with the archived v1.4.0 logs and a v1.5.0 run.
+- Removed compiled `__pycache__` files and the raw console transcript (it contained local file-system paths; the five per-run logs
+  are kept unchanged).
+
+### Verification (new evidence; see manuscript Table IV)
+- `verify_extras.py` sections 1–4 print the same quantities as 1.4.0. New: 2b outcome coverage of the randomized cases; 5a instrumented
+  safety-first ordering check; 5b balanced case generator (seed 2026) exercising all three decision states; 5c B2 order sensitivity;
+  6 mutation analysis (18 single-fault mutants, 8 checks). CLI flags `--quick`, `--json`, `--no-latency`, `--no-mutation`.
+- Oracle and baselines moved from `verify_extras.py` to `rgcdss/verification.py` (unchanged logic).
+
+### Fixes
+- FHIR AuditEvent and Provenance agents named a stale version ("Reference Spec v11"); they now report the package version.
+- Code comments in Algorithm 1 now cite the pseudocode line numbers used in the manuscript.
+
+### Interface
+- Redesigned clinical theme (design tokens, WCAG-AA text contrast, status by icon + text, keyboard focus ring, reduced-motion support,
+  responsive layout).
+- Decision page: animated four-step decision pipeline, ranked option cards with stacked Eq. (3) contribution bars, colour-coded
+  blocked-pathway cards that distinguish UNSAFE, UNKNOWN and Layer 2 failures.
+- What-if lab: one-click perturbations and a restore button.
+- New **Verification lab** page (conformance + coverage chart, mutation analysis, latency histogram with an explicit metric definition,
+  JSON export).
+- Scenarios page: horizontal stacked outcome chart, KPI tiles, B2 order-sensitivity table.
+- Knowledge graph: wrapped resource labels (no overlap), PNG export hint.
+- About page: citation with DOI placeholder.
+
+## 1.4.0 — V13 reference implementation
+Side-menu navigation with settings dialog, persistent what-if edits, safety-logic hardening, tier configuration file, Windows installer.

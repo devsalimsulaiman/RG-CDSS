@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rgcdss"
+version = "1.5.0"
+description = "Non-clinical reference implementation of a resource-gated, safety-first sepsis decision-support specification (dual-layer knowledge graph, FHIR-style audit)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Salim Liman Sulaiman" }, { name = "Nur Syadhila Che Lah" },
+  { name = "Aliyu Garba" }, { name = "Abdullahi Babamini Sulaiman" },
+]
+keywords = ["sepsis", "clinical decision support", "knowledge graph", "HL7 FHIR", "drug shortage", "research software"]
+dependencies = ["networkx>=3.2.1", "pandas>=2.1.0", "numpy>=1.26.0"]
+
+[project.optional-dependencies]
+app = ["streamlit>=1.40.0", "plotly>=5.18.0"]
+test = ["pytest>=8.0.0"]
+
+[tool.setuptools]
+packages = ["rgcdss", "rgcdss.ui", "rgcdss.ui.pages"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

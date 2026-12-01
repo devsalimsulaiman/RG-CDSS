@@ -1,0 +1,512 @@
+{
+  "software_version": "1.5.0",
+  "run_utc": "2026-11-30T19:08:44+00:00",
+  "quick": false,
+  "canonical": {
+    "conform": 12,
+    "total": 12,
+    "failed": []
+  },
+  "fuzz_v140": {
+    "finite": {
+      "n": 20000,
+      "seed": 11,
+      "generator": "v1.4.0",
+      "malformed": false,
+      "violations": 0,
+      "lexicographic_set_mismatches": 0,
+      "status_counts": {
+        "CRISIS_ESCALATION": 19154,
+        "SUBSTITUTION_CANDIDATES": 479,
+        "PRIMARY_VERIFIED": 367
+      },
+      "candidate_counts": {
+        "0": 19154,
+        "1": 819,
+        "2": 27
+      }
+    },
+    "malformed": {
+      "n": 20000,
+      "seed": 11,
+      "generator": "v1.4.0",
+      "malformed": true,
+      "violations": 0,
+      "lexicographic_set_mismatches": 0,
+      "status_counts": {
+        "CRISIS_ESCALATION": 19582,
+        "SUBSTITUTION_CANDIDATES": 236,
+        "PRIMARY_VERIFIED": 182
+      },
+      "candidate_counts": {
+        "0": 19582,
+        "1": 409,
+        "2": 9
+      }
+    }
+  },
+  "baselines": {
+    "rows": [
+      {
+        "scenario": "Scenario A",
+        "B1": "NON-ACTIONABLE",
+        "B2": "ACTIONABLE",
+        "RG": "ACTIONABLE"
+      },
+      {
+        "scenario": "Scenario B",
+        "B1": "NON-ACTIONABLE",
+        "B2": "ACTIONABLE",
+        "RG": "ACTIONABLE"
+      },
+      {
+        "scenario": "Scenario C",
+        "B1": "NON-ACTIONABLE",
+        "B2": "ACTIONABLE",
+        "RG": "ACTIONABLE"
+      },
+      {
+        "scenario": "Scenario D",
+        "B1": "NON-ACTIONABLE",
+        "B2": "NON-ACTIONABLE",
+        "RG": "ACTIONABLE"
+      },
+      {
+        "scenario": "Scenario E",
+        "B1": "NON-ACTIONABLE",
+        "B2": "NON-ACTIONABLE",
+        "RG": "ESCALATE"
+      },
+      {
+        "scenario": "Scenario F",
+        "B1": "NON-ACTIONABLE",
+        "B2": "NON-ACTIONABLE",
+        "RG": "ESCALATE"
+      },
+      {
+        "scenario": "Scenario G",
+        "B1": "NON-ACTIONABLE",
+        "B2": "NONE",
+        "RG": "ESCALATE"
+      },
+      {
+        "scenario": "Scenario H",
+        "B1": "NON-ACTIONABLE",
+        "B2": "NON-ACTIONABLE",
+        "RG": "ESCALATE"
+      },
+      {
+        "scenario": "Scenario I",
+        "B1": "NON-ACTIONABLE",
+        "B2": "NONE",
+        "RG": "ESCALATE"
+      },
+      {
+        "scenario": "Scenario J",
+        "B1": "NON-ACTIONABLE",
+        "B2": "NONE",
+        "RG": "ESCALATE"
+      },
+      {
+        "scenario": "Scenario K",
+        "B1": "ACTIONABLE",
+        "B2": "ACTIONABLE",
+        "RG": "ACTIONABLE"
+      }
+    ],
+    "counts": {
+      "B1": {
+        "ACTIONABLE": 1,
+        "NON-ACTIONABLE": 10,
+        "NONE": 0,
+        "ESCALATE": 0
+      },
+      "B2": {
+        "ACTIONABLE": 4,
+        "NON-ACTIONABLE": 4,
+        "NONE": 3,
+        "ESCALATE": 0
+      },
+      "RG": {
+        "ACTIONABLE": 5,
+        "NON-ACTIONABLE": 0,
+        "NONE": 0,
+        "ESCALATE": 6
+      }
+    }
+  },
+  "latency": {
+    "headline_4a": {
+      "n": 2000,
+      "mean": 0.029441935000000002,
+      "sd": 0.00526285614099179,
+      "median": 0.028319,
+      "p95": 0.036705,
+      "min": 0.0254,
+      "max": 0.159239
+    },
+    "supplementary_4b": {
+      "n": 120000,
+      "mean": 0.023058316658333335,
+      "sd": 0.01751183436063174,
+      "median": 0.0214195,
+      "p95": 0.031863,
+      "min": 0.010422,
+      "max": 2.986185
+    },
+    "per_case_median_ms": {
+      "Walkthrough (Sec. IV-D)": 0.028309,
+      "Scenario A": 0.0292245,
+      "Scenario B": 0.027131,
+      "Scenario C": 0.025817,
+      "Scenario D": 0.020525,
+      "Scenario E": 0.019059,
+      "Scenario F": 0.019915,
+      "Scenario G": 0.025322,
+      "Scenario H": 0.0115875,
+      "Scenario I": 0.019801,
+      "Scenario J": 0.019681,
+      "Scenario K": 0.013646
+    },
+    "environment": {
+      "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+      "ram": "16 GB",
+      "os": "Linux 6.18.44-fc-v880",
+      "python": "3.13.18",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "networkx": "3.7"
+    },
+    "definition": "per-decision computation time of one in-memory run_algorithm_2 call; excludes UI rendering, FHIR serialisation, disk and network I/O"
+  },
+  "additional": {
+    "safety_first_violations": 0,
+    "fuzz_balanced": {
+      "finite": {
+        "n": 20000,
+        "seed": 2026,
+        "generator": "balanced",
+        "malformed": false,
+        "violations": 0,
+        "lexicographic_set_mismatches": 0,
+        "status_counts": {
+          "CRISIS_ESCALATION": 9715,
+          "PRIMARY_VERIFIED": 6071,
+          "SUBSTITUTION_CANDIDATES": 4214
+        },
+        "candidate_counts": {
+          "0": 9715,
+          "1": 9157,
+          "2": 1037,
+          "3": 91
+        }
+      },
+      "malformed": {
+        "n": 20000,
+        "seed": 2026,
+        "generator": "balanced",
+        "malformed": true,
+        "violations": 0,
+        "lexicographic_set_mismatches": 0,
+        "status_counts": {
+          "CRISIS_ESCALATION": 10882,
+          "PRIMARY_VERIFIED": 4953,
+          "SUBSTITUTION_CANDIDATES": 4165
+        },
+        "candidate_counts": {
+          "0": 10882,
+          "1": 8228,
+          "2": 840,
+          "3": 50
+        }
+      }
+    },
+    "b2_order_sensitivity": [
+      {
+        "scenario": "Scenario A",
+        "orders": 6,
+        "ACTIONABLE": 6,
+        "NON-ACTIONABLE": 0,
+        "NONE": 0
+      },
+      {
+        "scenario": "Scenario B",
+        "orders": 6,
+        "ACTIONABLE": 4,
+        "NON-ACTIONABLE": 2,
+        "NONE": 0
+      },
+      {
+        "scenario": "Scenario C",
+        "orders": 6,
+        "ACTIONABLE": 3,
+        "NON-ACTIONABLE": 3,
+        "NONE": 0
+      },
+      {
+        "scenario": "Scenario D",
+        "orders": 2,
+        "ACTIONABLE": 1,
+        "NON-ACTIONABLE": 1,
+        "NONE": 0
+      },
+      {
+        "scenario": "Scenario E",
+        "orders": 2,
+        "ACTIONABLE": 0,
+        "NON-ACTIONABLE": 2,
+        "NONE": 0
+      },
+      {
+        "scenario": "Scenario F",
+        "orders": 6,
+        "ACTIONABLE": 0,
+        "NON-ACTIONABLE": 6,
+        "NONE": 0
+      },
+      {
+        "scenario": "Scenario G",
+        "orders": 6,
+        "ACTIONABLE": 0,
+        "NON-ACTIONABLE": 0,
+        "NONE": 6
+      },
+      {
+        "scenario": "Scenario H",
+        "orders": 2,
+        "ACTIONABLE": 0,
+        "NON-ACTIONABLE": 2,
+        "NONE": 0
+      },
+      {
+        "scenario": "Scenario I",
+        "orders": 6,
+        "ACTIONABLE": 0,
+        "NON-ACTIONABLE": 0,
+        "NONE": 6
+      },
+      {
+        "scenario": "Scenario J",
+        "orders": 6,
+        "ACTIONABLE": 0,
+        "NON-ACTIONABLE": 0,
+        "NONE": 6
+      },
+      {
+        "scenario": "Scenario K",
+        "orders": 6,
+        "ACTIONABLE": 6,
+        "NON-ACTIONABLE": 0,
+        "NONE": 0
+      }
+    ],
+    "b2_actionable_range": [
+      2,
+      5
+    ]
+  },
+  "mutation": {
+    "baseline_passes": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true,
+      "C6": true,
+      "C7": true,
+      "C8": true
+    },
+    "rows": [
+      {
+        "id": "A1",
+        "fault": "Freshness check removed (stale feeds accepted)",
+        "killed": true,
+        "killed_by": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C8"
+        ]
+      },
+      {
+        "id": "A2",
+        "fault": "Freshness boundary off by one (age = T_f treated as stale)",
+        "killed": true,
+        "killed_by": [
+          "C2",
+          "C3",
+          "C4"
+        ]
+      },
+      {
+        "id": "A3",
+        "fault": "Finite-number guard on stock removed (NaN accepted)",
+        "killed": true,
+        "killed_by": [
+          "C3",
+          "C4"
+        ]
+      },
+      {
+        "id": "A4",
+        "fault": "Negative-stock guard removed",
+        "killed": true,
+        "killed_by": [
+          "C8"
+        ]
+      },
+      {
+        "id": "A5",
+        "fault": "Plausibility cap (MAX_PLAUSIBLE_STOCK) removed",
+        "killed": true,
+        "killed_by": [
+          "C3",
+          "C4"
+        ]
+      },
+      {
+        "id": "A6",
+        "fault": "Batch-expiry check removed",
+        "killed": true,
+        "killed_by": [
+          "C2",
+          "C3",
+          "C4"
+        ]
+      },
+      {
+        "id": "A7",
+        "fault": "Formulary check removed",
+        "killed": true,
+        "killed_by": [
+          "C2",
+          "C3",
+          "C4"
+        ]
+      },
+      {
+        "id": "A8",
+        "fault": "UNKNOWN candidates treated as SAFE",
+        "killed": true,
+        "killed_by": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5"
+        ]
+      },
+      {
+        "id": "A9",
+        "fault": "Primary returned without its resource check",
+        "killed": true,
+        "killed_by": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C6",
+          "C7",
+          "C8"
+        ]
+      },
+      {
+        "id": "A10",
+        "fault": "No abstention: empty candidate set returned as substitution",
+        "killed": true,
+        "killed_by": [
+          "C1",
+          "C2",
+          "C3",
+          "C4"
+        ]
+      },
+      {
+        "id": "A11",
+        "fault": "Stock looked up BEFORE the safety gate (ordering fault)",
+        "killed": true,
+        "killed_by": [
+          "C5"
+        ]
+      },
+      {
+        "id": "A12",
+        "fault": "Weighted ranking order inverted",
+        "killed": true,
+        "killed_by": [
+          "C6",
+          "C7"
+        ]
+      },
+      {
+        "id": "A13",
+        "fault": "Eq. (3) weights w2 and w3 swapped",
+        "killed": true,
+        "killed_by": [
+          "C6"
+        ]
+      },
+      {
+        "id": "S1",
+        "fault": "Major DDI gate disabled",
+        "killed": true,
+        "killed_by": [
+          "C1",
+          "C2",
+          "C4",
+          "C5"
+        ]
+      },
+      {
+        "id": "S2",
+        "fault": "Undocumented allergy status no longer yields UNKNOWN",
+        "killed": true,
+        "killed_by": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5"
+        ]
+      },
+      {
+        "id": "S3",
+        "fault": "Cross-allergy rule disabled",
+        "killed": true,
+        "killed_by": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5"
+        ]
+      },
+      {
+        "id": "S4",
+        "fault": "Renal (eGFR) limit disabled",
+        "killed": true,
+        "killed_by": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5"
+        ]
+      },
+      {
+        "id": "S5",
+        "fault": "QTc ceiling raised by 100 ms",
+        "killed": true,
+        "killed_by": [
+          "C3",
+          "C4",
+          "C5"
+        ]
+      }
+    ],
+    "killed": 18,
+    "total": 18,
+    "n": 2000
+  }
+}
