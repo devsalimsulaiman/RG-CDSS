@@ -1,0 +1,150 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "timestamp": "2026-12-02T11:03:47.706901+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:e9a37ba1-5ad0-4302-b2f4-1e93b20f9346",
+   "resource": {
+    "resourceType": "AuditEvent",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">RG-CDSS decision audit: SUBSTITUTION_CANDIDATES</div>"
+    },
+    "type": {
+     "system": "http://dicom.nema.org/resources/ontology/DCM",
+     "code": "110112",
+     "display": "Query"
+    },
+    "action": "E",
+    "recorded": "2026-12-02T11:03:47.706901+00:00",
+    "outcome": "0",
+    "outcomeDesc": "SUBSTITUTION_CANDIDATES",
+    "agent": [
+     {
+      "who": {
+       "display": "RG-CDSS Deterministic Safety & Resource Engine (reference implementation v1.6.0)"
+      },
+      "requestor": false
+     }
+    ],
+    "source": {
+     "observer": {
+      "display": "DL-KG Reference Verification Prototype"
+     }
+    },
+    "entity": [
+     {
+      "what": {
+       "identifier": {
+        "system": "urn:rgcdss:patient-id",
+        "value": "PT-WALKTHROUGH-01"
+       }
+      }
+     },
+     {
+      "name": "RankedCandidates",
+      "detail": [
+       {
+        "type": "Vasopressin",
+        "valueString": "Rank=1; Score=0.947 (G_rank=1.00, S_margin=1.00, F_norm=0.733)"
+       },
+       {
+        "type": "Epinephrine",
+        "valueString": "Rank=2; Score=0.657 (G_rank=0.60, S_margin=0.70, F_norm=0.733)"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:506259b5-b3f4-4272-bb4f-81a98ff43a49",
+   "resource": {
+    "resourceType": "Provenance",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Provenance of RG-CDSS decision SUBSTITUTION_CANDIDATES (primary pathway Norepinephrine)</div>"
+    },
+    "target": [
+     {
+      "identifier": {
+       "system": "urn:rgcdss:patient-id",
+       "value": "PT-WALKTHROUGH-01"
+      }
+     }
+    ],
+    "recorded": "2026-12-02T11:03:47.706901+00:00",
+    "activity": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-DataOperation",
+       "code": "CREATE",
+       "display": "create"
+      }
+     ],
+     "text": "Deterministic DL-KG pathway evaluation"
+    },
+    "agent": [
+     {
+      "who": {
+       "display": "RG-CDSS Reference Engine (Algorithms 1 & 2), v1.6.0"
+      }
+     }
+    ],
+    "reason": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+        "code": "TREAT",
+        "display": "treatment"
+       }
+      ],
+      "text": "Decision state: SUBSTITUTION_CANDIDATES; Primary pathway: Norepinephrine"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7fdb4bee-c13c-4ced-b054-33aa82ab8a9b",
+   "resource": {
+    "resourceType": "DetectedIssue",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Norepinephrine rejected at Layer 2 Operational Gate (Alg. 1)</div>"
+    },
+    "status": "final",
+    "severity": "high",
+    "patient": {
+     "identifier": {
+      "system": "urn:rgcdss:patient-id",
+      "value": "PT-WALKTHROUGH-01"
+     }
+    },
+    "identifiedDateTime": "2026-12-02T11:03:47.706901+00:00",
+    "detail": "Norepinephrine [Layer 2 Operational Gate (Alg. 1)]: INSUFFICIENT_OR_RESTRICTED_RESOURCE"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:31cbe498-d2f1-4330-ba83-3a9cd35e99b0",
+   "resource": {
+    "resourceType": "DetectedIssue",
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Dopamine rejected at Layer 1 Safety Gate (UNSAFE)</div>"
+    },
+    "status": "final",
+    "severity": "high",
+    "patient": {
+     "identifier": {
+      "system": "urn:rgcdss:patient-id",
+      "value": "PT-WALKTHROUGH-01"
+     }
+    },
+    "identifiedDateTime": "2026-12-02T11:03:47.706901+00:00",
+    "detail": "Dopamine [Layer 1 Safety Gate (UNSAFE)]: [Gate A - DDI] Major tachyarrhythmia interaction: Dopamine + Amiodarone in atrial fibrillation; [Gate D - Disease Contraindication] Contraindicated in uncontrolled atrial fibrillation / tachyarrhythmia (ICD-10 I48.91)"
+   }
+  }
+ ]
+}

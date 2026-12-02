@@ -1,0 +1,11 @@
+   5374 warning	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+   5374 error	STRUCTURE	Unable to resolve resource with reference 'Patient/<patient-id>'
+   5374 error	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+   5374 error	REQUIRED	Bundle entry missing fullUrl
+   5374 error	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+    932 warning	CODEINVALID	The Coding provided (http://terminology.hl7.org/CodeSystem/audit-event-type#110112) was not found in the value set 'Audit Event ID' (http://hl7.org/fhir/ValueSet/audit-event-type|4.0.1), and a code SHALL come from this value set unless it has no suitable code (note that the validator cannot judge what is suitable).  (error message = The provided code 'http://terminology.hl7.org/CodeSystem/audit-event-type#110112 ('Query')' was not found in the value set 'http://hl7.org/fhir/ValueSet/audit-event-type|4.0.1'; Unknown code '110112' in the CodeSystem 'http://terminology.hl7.org/CodeSystem/audit-event-type' version '4.0.1')
+    932 warning	CODEINVALID	None of the codings provided are in the value set 'Provenance activity type' (http://hl7.org/fhir/ValueSet/provenance-activity-type|4.0.1), and a coding SHALL come from this value set unless it has no suitable code (note that the validator cannot judge what is suitable) (codes = http://terminology.hl7.org/CodeSystem/v3-DataOperation#CREATE)
+    932 warning	CODEINVALID	No code provided, and a code should be provided from the value set 'V3 Value SetPurposeOfUse' (http://terminology.hl7.org/ValueSet/v3-PurposeOfUse|2014-03-26)
+    932 error	INVALID	Wrong Display Name 'Deterministic DL-KG Pathway Evaluation' for http://terminology.hl7.org/CodeSystem/v3-DataOperation#CREATE. Valid display is 'create' (for the language(s) 'en-US')
+    932 error	CODEINVALID	Unknown code '110112' in the CodeSystem 'http://terminology.hl7.org/CodeSystem/audit-event-type' version '4.0.1'
+    844 error	INVALID	Array cannot be empty - the property should not be present if it has no values

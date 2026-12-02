@@ -1,5 +1,25 @@
 # Changelog
 
+## 1.6.0 — unreleased (prepared 2026-12-02)
+
+Decision logic is **unchanged** from 1.5.0 (byte-identical decisions on the Synthea cohort; all 1.5.0 tests still pass).
+
+### FHIR conformance (`rgcdss/fhir.py`)
+Checked with the official HL7 FHIR Validator 7.0.8 against base FHIR R4; the 1.5.0 output failed validation, 1.6.0 passes with
+0 errors and 0 warnings (results/v1.6.0_synthea_fhir/). Changes:
+- every Bundle entry has a `fullUrl` (`urn:uuid:`), as R4 requires for collection Bundles;
+- the patient is referenced by identifier (`urn:rgcdss:patient-id`) instead of an unresolvable literal `Patient/<id>`;
+- AuditEvent.type uses DICOM `110112` "Query" from `http://dicom.nema.org/resources/ontology/DCM` (was the wrong code system);
+- Provenance.activity uses the correct display `create`, with the free-text description in `activity.text`;
+  Provenance.reason carries v3-ActReason `TREAT`;
+- AuditEvent.entity omits the empty candidate list on escalation; every resource has a short generated narrative.
+
+### New evidence
+- `synthea_replay.py`: replays Synthea-generated sepsis and septic-shock episodes (377 episodes, 932 decisions) through the
+  decision procedure with an Eq. (1) oracle check, a determinism re-run and the B2 comparison.
+- `run_synthea_fhir_validation.sh` and `results/v1.6.0_synthea_fhir/`: scripts, logs and outputs of both checks.
+- Test added: structural R4 rules of the Bundle (61 tests).
+
 ## 1.5.0 — 2026-11-30 (pre-submission review release)
 
 Decision logic (`safety.py`, `algorithms.py`, scenario definitions, tier values) is **functionally unchanged** from 1.4.0: all

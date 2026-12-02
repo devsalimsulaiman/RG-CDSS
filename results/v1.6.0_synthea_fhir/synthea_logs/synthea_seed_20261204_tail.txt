@@ -1,0 +1,40 @@
+1490 -- Dwain139 Schinner682 (43 y/o M) Lowell, Massachusetts  (59607)
+1491 -- Byron202 Champlin946 (52 y/o M) Boston, Massachusetts  (71832)
+1492 -- Jennefer743 Satterfield305 (20 y/o F) Southampton, Massachusetts  (27467)
+1494 -- Adriana394 Elisa944 Mart?nez540 (36 y/o F) Holyoke, Massachusetts  (51949)
+1493 -- Clelia416 Mariko625 Gusikowski974 (44 y/o F) Barnstable, Massachusetts  (62321)
+java.nio.file.InvalidPathException: Malformed input or input contains unmappable characters: Adriana394_Elisa944_Mart?nez540_68788ca6-a1a0-8b8c-7cc0-f70616664202.json
+	at java.base/sun.nio.fs.UnixPath.encode(UnixPath.java:129)
+	at java.base/sun.nio.fs.UnixPath.<init>(UnixPath.java:76)
+	at java.base/sun.nio.fs.UnixFileSystem.getPath(UnixFileSystem.java:313)
+	at java.base/java.nio.file.Path.resolve(Path.java:516)
+	at org.mitre.synthea.export.Exporter.exportRecord(Exporter.java:369)
+	at org.mitre.synthea.export.Exporter.export(Exporter.java:269)
+	at org.mitre.synthea.engine.Generator.generatePerson(Generator.java:606)
+	at org.mitre.synthea.engine.Generator.lambda$run$5(Generator.java:441)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+1495 -- Alberto639 Kassulke119 (65 y/o M) Woburn, Massachusetts  (96402)
+1496 -- Vaughn909 Terry864 (39 y/o M) Stoneham, Massachusetts  (52470)
+1497 -- Jerrold404 Lind531 (34 y/o M) Boston, Massachusetts  (46487)
+1470 -- Clarence5 Nader710 (86 y/o M) Dedham, Massachusetts DECEASED (121270)
+1498 -- Ernie189 Turcotte120 (48 y/o M) Cambridge, Massachusetts  (65085)
+1499 -- Marcelo725 Streich926 (54 y/o M) Bourne, Massachusetts  (74658)
+1500 -- Josefina523 Jaime666 Johnston597 (78 y/o F) Douglas, Massachusetts  (113687)
+1470 -- Amado512 Friesen796 (86 y/o M) Dedham, Massachusetts DECEASED (122311)
+1470 -- Hiram237 Greenfelder433 (68 y/o M) Dedham, Massachusetts DECEASED (93343)
+1470 -- Lawerence6 Goyette777 (85 y/o M) Dedham, Massachusetts DECEASED (116745)
+1470 -- Evan94 Bode78 (68 y/o M) Dedham, Massachusetts DECEASED (98783)
+1470 -- Benito209 Goyette777 (56 y/o M) Dedham, Massachusetts DECEASED (77328)
+1470 -- Numbers230 Welch179 (98 y/o M) Dedham, Massachusetts DECEASED (137121)
+1470 -- Stephen891 Hessel84 (85 y/o M) Dedham, Massachusetts  (120177)
+Records: total=1685, alive=1492, dead=193
+RNG=1500
+Clinician RNG=5643
+
+You've just generated 1685 patients! We're happy to know Synthea is helping you with your project.
+Like what we're doing? Synthea is an open-source project, and your support helps us keep building.
+Please consider ]8;;https://github.com/sponsors/synthetichealthmaking a donation]8;; (https://github.com/sponsors/synthetichealth).
+

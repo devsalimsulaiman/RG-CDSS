@@ -1,0 +1,40 @@
+1485 -- Pierre431 Koch169 (3 y/o M) Holyoke, Massachusetts  (5340)
+1484 -- Dante562 Daugherty69 (52 y/o M) Monson, Massachusetts  (73258)
+1487 -- Marisha663 Boehm581 (27 y/o F) Lawrence, Massachusetts  (38295)
+1488 -- Ross213 Rippin620 (72 y/o M) Ludlow, Massachusetts  (97965)
+1489 -- Alleen813 Malika385 Hahn503 (53 y/o F) Belmont, Massachusetts  (73743)
+1491 -- Leonor133 Medrano332 (10 y/o F) Dedham, Massachusetts  (13813)
+1490 -- Louis204 Littel644 (66 y/o M) Reading, Massachusetts  (122558)
+1486 -- Valerie954 Delcie812 Streich926 (104 y/o F) Boston, Massachusetts  (199172)
+1493 -- Emilio417 Gutmann970 (58 y/o M) Boxford, Massachusetts DECEASED (79288)
+1492 -- Randi364 Pilar644 Stokes453 (43 y/o F) Westwood, Massachusetts  (60146)
+1494 -- Max124 Lemke654 (60 y/o M) New Bedford, Massachusetts  (82780)
+1493 -- Lonnie913 Ondricka197 (77 y/o M) Boxford, Massachusetts  (111281)
+1495 -- Marta91 Le?n820 (11 y/o F) Whitinsville, Massachusetts  (14727)
+java.nio.file.InvalidPathException: Malformed input or input contains unmappable characters: Marta91_Le?n820_2e563655-486d-4db4-567c-2be1e7b6c3cd.json
+	at java.base/sun.nio.fs.UnixPath.encode(UnixPath.java:129)
+	at java.base/sun.nio.fs.UnixPath.<init>(UnixPath.java:76)
+	at java.base/sun.nio.fs.UnixFileSystem.getPath(UnixFileSystem.java:313)
+	at java.base/java.nio.file.Path.resolve(Path.java:516)
+	at org.mitre.synthea.export.Exporter.exportRecord(Exporter.java:369)
+	at org.mitre.synthea.export.Exporter.export(Exporter.java:269)
+	at org.mitre.synthea.engine.Generator.generatePerson(Generator.java:606)
+	at org.mitre.synthea.engine.Generator.lambda$run$5(Generator.java:441)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+1496 -- Amado512 Luettgen772 (10 y/o M) Bridgewater, Massachusetts  (13612)
+1498 -- Kaci716 Lael572 Streich926 (32 y/o F) Newton, Massachusetts  (44167)
+1497 -- Latia151 Brittanie254 Kihn564 (53 y/o F) Billerica, Massachusetts DECEASED (83681)
+1499 -- Byron202 Sanford861 (62 y/o M) Boston, Massachusetts  (85608)
+1500 -- Domenic627 Bailey598 (33 y/o M) Malden, Massachusetts  (46024)
+1497 -- Ardelia466 Phyllis779 Kulas532 (73 y/o F) Billerica, Massachusetts  (103768)
+Records: total=1704, alive=1498, dead=206
+RNG=1500
+Clinician RNG=5639
+
+You've just generated 1704 patients! We're happy to know Synthea is helping you with your project.
+Like what we're doing? Synthea is an open-source project, and your support helps us keep building.
+Please consider ]8;;https://github.com/sponsors/synthetichealthmaking a donation]8;; (https://github.com/sponsors/synthetichealth).
+

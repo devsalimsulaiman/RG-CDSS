@@ -1,0 +1,40 @@
+1466 -- Shelia548 Bobbi508 Durgan499 (85 y/o F) Palmer, Massachusetts DECEASED (122442)
+1480 -- Gil594 Bogan287 (52 y/o M) New Bedford, Massachusetts  (70633)
+1481 -- Tanja584 McCullough561 (13 y/o F) Everett, Massachusetts  (17603)
+1483 -- Toby274 Shaneka79 Kilback373 (61 y/o F) Brookline, Massachusetts  (84175)
+1482 -- Buck819 Dach178 (69 y/o M) Newton, Massachusetts  (101949)
+1484 -- Elly836 Hermann103 (21 y/o F) Springfield, Massachusetts  (29798)
+1466 -- Jettie913 Wintheiser220 (53 y/o F) Palmer, Massachusetts DECEASED (74852)
+1485 -- Keven605 Waters156 (52 y/o M) Medford, Massachusetts  (71156)
+1487 -- Thad495 Ruecker817 (3 y/o M) Chicopee, Massachusetts  (4396)
+1455 -- Myra819 Clemencia569 King743 (82 y/o F) Smith Mills, Massachusetts DECEASED (116645)
+1488 -- Annamarie398 Gleichner915 (0 y/o F) Dalton, Massachusetts  (768)
+1489 -- Ashlyn643 Turner526 (9 y/o F) Boston, Massachusetts  (13080)
+1486 -- James276 Vandervort697 (63 y/o M) Braintree, Massachusetts  (86333)
+1466 -- Jerrie417 Sanford861 (87 y/o F) Palmer, Massachusetts DECEASED (125641)
+1490 -- Cecil300 Wisozk929 (37 y/o M) Pittsfield, Massachusetts  (49519)
+1492 -- Asa127 Friesen796 (18 y/o M) Barnstable, Massachusetts  (25583)
+1491 -- Hertha832 Naida467 Koelpin146 (29 y/o F) Wrentham, Massachusetts  (41827)
+1455 -- Justa309 Walsh511 (79 y/o F) Smith Mills, Massachusetts DECEASED (113455)
+1493 -- Michaele314 Nelida367 Brown30 (40 y/o F) Ashland, Massachusetts  (55828)
+1494 -- Mariano761 Smitham825 (29 y/o M) Boston, Massachusetts  (40065)
+1496 -- Soon875 Kunze215 (18 y/o F) West Springfield, Massachusetts  (25236)
+1495 -- Qiana980 Batz141 (56 y/o F) Newton, Massachusetts  (77494)
+1466 -- Alecia465 Basilia559 Cummerata161 (101 y/o F) Palmer, Massachusetts  (143113)
+1455 -- Mariette443 Dulce933 Koss676 (77 y/o F) Smith Mills, Massachusetts DECEASED (110273)
+1497 -- Ashanti808 Rea30 Hettinger594 (28 y/o F) Wakefield, Massachusetts  (39125)
+1499 -- Jaimee549 Prohaska837 (20 y/o F) Brockton, Massachusetts  (26641)
+1500 -- Kent912 Thompson596 (38 y/o M) North Andover, Massachusetts  (52236)
+1498 -- Milly429 Collins926 (78 y/o F) Springfield, Massachusetts  (110137)
+1455 -- Evelina828 Dina200 O'Conner199 (86 y/o F) Smith Mills, Massachusetts DECEASED (129050)
+1455 -- Yuko264 Delta800 Kassulke119 (99 y/o F) Smith Mills, Massachusetts DECEASED (139517)
+1455 -- Ivory697 Doyle959 (88 y/o F) Smith Mills, Massachusetts DECEASED (125222)
+1455 -- Gianna370 McClure239 (104 y/o F) Smith Mills, Massachusetts  (147195)
+Records: total=1723, alive=1497, dead=226
+RNG=1500
+Clinician RNG=5640
+
+You've just generated 1723 patients! We're happy to know Synthea is helping you with your project.
+Like what we're doing? Synthea is an open-source project, and your support helps us keep building.
+Please consider ]8;;https://github.com/sponsors/synthetichealthmaking a donation]8;; (https://github.com/sponsors/synthetichealth).
+

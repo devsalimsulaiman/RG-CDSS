@@ -1,0 +1,40 @@
+1472 -- Somer38 Moen819 (36 y/o F) Boston, Massachusetts  (52137)
+1474 -- Lauran65 Howell947 (50 y/o F) Worcester, Massachusetts  (67922)
+1476 -- Elbert916 Rohan584 (11 y/o M) Lowell, Massachusetts  (15379)
+1475 -- Artie871 Hansen121 (61 y/o F) Cambridge, Massachusetts  (84039)
+1477 -- Mertie42 Gaylord332 (39 y/o F) Taunton, Massachusetts  (56311)
+1478 -- Charles364 Romaguera67 (25 y/o M) Medford, Massachusetts  (34505)
+1480 -- Pamula578 Cristen212 Harvey63 (57 y/o F) Pittsfield, Massachusetts  (80288)
+1482 -- Clark193 Morissette863 (15 y/o M) Milton, Massachusetts  (20749)
+1481 -- Kimber624 Eleonore965 Berge125 (40 y/o F) Easthampton, Massachusetts  (54984)
+1485 -- Steve819 Hills818 (6 y/o M) Brockton, Massachusetts  (9137)
+1479 -- Shirl54 Gabriel934 Hodkiewicz467 (77 y/o F) Randolph, Massachusetts DECEASED (106421)
+1483 -- Rosena550 Clemmie560 Lueilwitz711 (35 y/o F) Whitinsville, Massachusetts  (49787)
+1484 -- Lyle846 Runolfsdottir785 (45 y/o M) Ware, Massachusetts DECEASED (67200)
+1486 -- Philip822 Schulist381 (64 y/o M) Worcester, Massachusetts  (92386)
+1487 -- Vikki110 Moore224 (3 y/o F) Malden, Massachusetts  (5045)
+1479 -- Ami949 Onie555 Fisher429 (82 y/o F) Randolph, Massachusetts DECEASED (131296)
+1488 -- Jim478 Durgan499 (63 y/o M) Marlborough, Massachusetts  (90373)
+1484 -- Elroy493 Paucek755 (58 y/o M) Ware, Massachusetts DECEASED (80533)
+1490 -- Sherill945 Lind531 (16 y/o F) Lancaster, Massachusetts  (22118)
+1484 -- Brad867 Champlin946 (61 y/o M) Ware, Massachusetts  (84533)
+1489 -- Kina737 Shantae970 Carter549 (59 y/o F) Medfield, Massachusetts  (119072)
+1491 -- Myles862 Nienow652 (62 y/o M) Lynn, Massachusetts  (87055)
+1493 -- Tiffany303 Herta650 Johnson679 (38 y/o F) Worcester, Massachusetts  (54930)
+1492 -- Prince887 Langworth352 (62 y/o M) Waltham, Massachusetts  (89797)
+1479 -- Tajuana20 Breitenberg711 (86 y/o F) Randolph, Massachusetts  (120355)
+1494 -- Kieth891 Brown30 (46 y/o M) East Sandwich, Massachusetts  (63339)
+1496 -- Keven605 Rowe323 (42 y/o M) Boxborough, Massachusetts  (57621)
+1495 -- Thao506 Morgan564 Berge125 (51 y/o F) Cohasset, Massachusetts  (70291)
+1497 -- Refugio197 Rice937 (10 y/o M) Mashpee, Massachusetts  (14175)
+1499 -- Santiago500 Lara964 (20 y/o M) Boston, Massachusetts  (27256)
+1498 -- Cliff504 Kertzmann286 (28 y/o M) Boston, Massachusetts  (38510)
+1500 -- Soledad678 Elsa29 Villegas15 (46 y/o F) Fall River, Massachusetts  (66391)
+Records: total=1762, alive=1498, dead=264
+RNG=1500
+Clinician RNG=5642
+
+You've just generated 1762 patients! We're happy to know Synthea is helping you with your project.
+Like what we're doing? Synthea is an open-source project, and your support helps us keep building.
+Please consider ]8;;https://github.com/sponsors/synthetichealthmaking a donation]8;; (https://github.com/sponsors/synthetichealth).
+

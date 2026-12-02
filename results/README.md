@@ -11,4 +11,7 @@
   Conformance, coverage, baseline and mutation results are deterministic and identical across platforms; its timing values describe
   that machine only and must not be mixed with the manuscript's values.
 
+* `v1.6.0_synthea_fhir/` — Synthea replay (377 synthetic sepsis episodes, 932 decisions, all conforming to Eq. (1)) and HL7 FHIR
+  Validator results for the v1.5.0 and v1.6.0 audit Bundles (v1.6.0: 0 errors). See its README. Not part of the archived 1.5.0 release.
+
 To add further runs, use `python verify_extras.py --json results/<name>.json` and archive the text output alongside.

@@ -1,0 +1,13 @@
+Run date (UTC): 2026-12-02T11:04:16Z
+OS: Linux 6.18.44-fc-v1098
+openjdk version "21.0.13.1" 2026-11-17
+Python 3.13.18
+HL7 FHIR Validator: FHIR Validation tool Version 7.0.8 (Git# f4943db72968). Built 2026-11-26T20:33:11.263Z (5 days old)
+validator_cli.jar sha256: c7c901a978bf9edc8511ffc957cdfa64bda72c500c6461cfe97a254d97759407
+Synthea: synthea-with-dependencies.jar, release 'master-branch-latest', build 0857400
+synthea jar sha256: 1f3db1eba5fc4bb0808e1eab7a863801ddf77887ab71705f142ea9092390c15f
+FHIR packages loaded by the validator (from the registry.npmjs.org HL7 mirror, SHA-1 verified; packages.fhir.org was unreachable):
+  hl7.fhir.r4.core#4.0.1, hl7.fhir.xver-extensions#0.1.0
+  Not loaded: HL7 Terminology (THO) and HL7 Extensions packages (the validator pins hl7.terminology.r4#6.2.0 and
+  hl7.fhir.uv.extensions.r4#5.2.0, which the mirror does not carry). Terminology server: none (equivalent to -tx n/a).
+Python packages: networkx==3.7 numpy==2.5.5 pandas==3.1.2 

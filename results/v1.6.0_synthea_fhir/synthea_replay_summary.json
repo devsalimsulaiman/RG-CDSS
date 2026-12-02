@@ -1,0 +1,107 @@
+{
+  "software_version": "1.6.0",
+  "run_utc": "2026-12-02T11:01:51+00:00",
+  "patient_bundles_read": 378,
+  "episodes": 377,
+  "septic_shock_episodes": 89,
+  "cohort": {
+    "age_median": 35,
+    "female": 176,
+    "map_present": 130,
+    "lactate_present": 118,
+    "egfr_within_72h": 12,
+    "alt_within_72h": 12,
+    "iv_access": {
+      "PERIPHERAL": 130,
+      "None": 247
+    },
+    "penicillin_allergy": 10,
+    "atrial_fibrillation": 0
+  },
+  "by_window": {
+    "72h": {
+      "decisions": 932,
+      "conform_eq1": 932,
+      "deterministic": 932,
+      "nominal": {
+        "decisions": 466,
+        "status": {
+          "CRISIS_ESCALATION": 422,
+          "PRIMARY_VERIFIED": 44
+        },
+        "primary_gate": {
+          "UNSAFE": 12,
+          "SAFE": 44,
+          "UNKNOWN": 410
+        },
+        "b2": {
+          "NON-ACTIONABLE": 422,
+          "ACTIONABLE": 44
+        }
+      },
+      "shortage": {
+        "decisions": 466,
+        "status": {
+          "CRISIS_ESCALATION": 422,
+          "SUBSTITUTION_CANDIDATES": 44
+        },
+        "primary_gate": {
+          "UNSAFE": 12,
+          "SAFE": 44,
+          "UNKNOWN": 410
+        },
+        "b2": {
+          "NON-ACTIONABLE": 422,
+          "ACTIONABLE": 44
+        }
+      },
+      "unknown_reasons_primary": {
+        "Recent eGFR panel missing": 730,
+        "Recent hepatic transaminase": 730,
+        "Intravenous access status is missing or unverified": 90
+      }
+    },
+    "365d": {
+      "decisions": 932,
+      "conform_eq1": 932,
+      "deterministic": 932,
+      "nominal": {
+        "decisions": 466,
+        "status": {
+          "CRISIS_ESCALATION": 415,
+          "PRIMARY_VERIFIED": 51
+        },
+        "primary_gate": {
+          "UNSAFE": 15,
+          "SAFE": 51,
+          "UNKNOWN": 400
+        },
+        "b2": {
+          "NON-ACTIONABLE": 415,
+          "ACTIONABLE": 51
+        }
+      },
+      "shortage": {
+        "decisions": 466,
+        "status": {
+          "CRISIS_ESCALATION": 415,
+          "SUBSTITUTION_CANDIDATES": 51
+        },
+        "primary_gate": {
+          "UNSAFE": 15,
+          "SAFE": 51,
+          "UNKNOWN": 400
+        },
+        "b2": {
+          "NON-ACTIONABLE": 415,
+          "ACTIONABLE": 51
+        }
+      },
+      "unknown_reasons_primary": {
+        "Recent hepatic transaminase": 710,
+        "Recent eGFR panel missing": 672,
+        "Intravenous access status is missing or unverified": 90
+      }
+    }
+  }
+}

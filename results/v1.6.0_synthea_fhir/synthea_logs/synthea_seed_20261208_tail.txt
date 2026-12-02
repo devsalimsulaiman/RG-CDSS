@@ -1,0 +1,40 @@
+1474 -- Sharla853 Lesch175 (34 y/o F) Worcester, Massachusetts  (49434)
+1469 -- Boyd728 Barton704 (83 y/o M) Rowley, Massachusetts  (116876)
+1475 -- Dana512 Will178 (9 y/o M) Arlington, Massachusetts DECEASED (12756)
+1476 -- Hank686 Kuhn96 (48 y/o M) Somerville, Massachusetts  (66262)
+1475 -- Mose244 Lang846 (52 y/o M) Arlington, Massachusetts  (71771)
+1478 -- Terrance440 Leuschke194 (3 y/o M) Worcester, Massachusetts DECEASED (4384)
+1479 -- Taryn906 Beer512 (18 y/o F) Springfield, Massachusetts  (24976)
+1477 -- Teodora360 Farah862 Leuschke194 (59 y/o F) Berkley, Massachusetts  (82925)
+1478 -- Leandro563 Bruen238 (62 y/o M) Worcester, Massachusetts  (85643)
+1481 -- Cherie102 Zulauf375 (39 y/o F) Chelsea, Massachusetts  (53918)
+1483 -- Micah422 Shields502 (31 y/o M) Attleboro, Massachusetts  (41924)
+1482 -- Ema785 Chia293 Thiel172 (51 y/o F) Duxbury, Massachusetts  (70769)
+1484 -- Mario764 White193 (43 y/o F) Dedham, Massachusetts  (62139)
+1480 -- Casey401 Kling921 (74 y/o M) Brookline, Massachusetts  (105605)
+1487 -- America446 Windler79 (7 y/o F) Worcester, Massachusetts  (11497)
+1488 -- Corey514 Wunsch504 (19 y/o M) Fall River, Massachusetts  (26652)
+1486 -- Jama227 Osinski784 (62 y/o F) Yarmouth Port, Massachusetts  (87144)
+1485 -- Albert312 Keebler762 (66 y/o M) Brookline, Massachusetts  (142315)
+1490 -- Douglass930 Mertz280 (10 y/o M) Lawrence, Massachusetts  (14012)
+1492 -- Erminia669 Satterfield305 (0 y/o F) Cambridge, Massachusetts  (955)
+1489 -- Eva64 Eva64 Altamirano540 (63 y/o F) Newton, Massachusetts  (90370)
+1493 -- Jesus702 Romaguera67 (44 y/o M) Sandwich, Massachusetts  (61460)
+1491 -- Ethan766 Waters156 (56 y/o M) Quincy, Massachusetts DECEASED (76844)
+1494 -- Annalisa973 Bernarda685 King743 (34 y/o F) Chicopee, Massachusetts  (47807)
+1495 -- Graig740 Kerluke267 (46 y/o M) Lawrence, Massachusetts  (62411)
+1497 -- Cassey386 Muller251 (5 y/o F) Pittsfield, Massachusetts  (7450)
+1491 -- Milford485 Cole117 (58 y/o M) Quincy, Massachusetts DECEASED (96551)
+1498 -- Elvis145 Sipes176 (21 y/o M) Nantucket, Massachusetts  (28150)
+1496 -- Delaine470 Monet875 Kassulke119 (56 y/o F) Andover, Massachusetts  (78072)
+1499 -- Kasey569 Spinka232 (48 y/o M) Wilmington, Massachusetts  (76064)
+1500 -- Colton403 Hettinger594 (66 y/o M) Orleans, Massachusetts  (92831)
+1491 -- Rafael239 O'Connell601 (66 y/o M) Quincy, Massachusetts  (94303)
+Records: total=1682, alive=1494, dead=188
+RNG=1500
+Clinician RNG=5639
+
+You've just generated 1682 patients! We're happy to know Synthea is helping you with your project.
+Like what we're doing? Synthea is an open-source project, and your support helps us keep building.
+Please consider ]8;;https://github.com/sponsors/synthetichealthmaking a donation]8;; (https://github.com/sponsors/synthetichealth).
+

@@ -1,25 +1,50 @@
 """
 rgcdss/fhir.py
 --------------
-Serializes RG-CDSS decision packages into standards-aligned HL7 FHIR-style R4
-Bundle entries (AuditEvent, Provenance, DetectedIssue, CommunicationRequest)
-for specification demonstration and audit traceability.
+Serializes RG-CDSS decision packages into HL7 FHIR R4 (4.0.1) collection Bundles
+(AuditEvent, Provenance, DetectedIssue, CommunicationRequest) for specification
+demonstration and audit traceability.
+
+v1.6.0: the output is checked with the official HL7 FHIR Validator (base R4 profiles; see
+results/v1.6.0_synthea_fhir/). Changes from v1.5.0 that remove every validator error:
+  * every Bundle entry has a fullUrl (urn:uuid), as R4 requires for non-transaction Bundles;
+  * the patient is referenced by identifier (logical reference), because the Patient resource
+    itself is owned by the EHR and is not part of the audit bundle;
+  * AuditEvent.type uses the DICOM code 110112 "Query" from its own code system;
+  * Provenance.activity uses the correct display for v3-DataOperation CREATE;
+  * empty arrays are omitted; each resource carries a short generated narrative.
 """
 
 from datetime import datetime, timezone
+from html import escape
 from typing import Any, Dict
+import uuid
 from .algorithms import DecisionOutput
 from . import __version__ as _VERSION
 
 
+PATIENT_ID_SYSTEM = "urn:rgcdss:patient-id"
+
+
+def _patient_ref(patient_id: str) -> Dict[str, Any]:
+    """Logical reference to the EHR patient (not resolvable inside the audit bundle by design)."""
+    return {"identifier": {"system": PATIENT_ID_SYSTEM, "value": str(patient_id)}}
+
+
+def _narrative(text: str) -> Dict[str, str]:
+    return {"status": "generated", "div": f'<div xmlns="http://www.w3.org/1999/xhtml">{escape(text)}</div>'}
+
+
 def build_fhir_bundle(decision: DecisionOutput) -> Dict[str, Any]:
-    """Constructs an HL7 FHIR-style R4 collection Bundle containing AuditEvent, Provenance, DetectedIssue, and CommunicationRequest entries."""
+    """Constructs an HL7 FHIR R4 collection Bundle containing AuditEvent, Provenance, DetectedIssue, and CommunicationRequest entries."""
     now_iso = datetime.now(timezone.utc).isoformat()
+    patient_ref = _patient_ref(decision.patient_id)
 
     audit_event = {
         "resourceType": "AuditEvent",
+        "text": _narrative(f"RG-CDSS decision audit: {decision.status}"),
         "type": {
-            "system": "http://terminology.hl7.org/CodeSystem/audit-event-type",
+            "system": "http://dicom.nema.org/resources/ontology/DCM",
             "code": "110112",
             "display": "Query",
         },
@@ -38,8 +63,7 @@ def build_fhir_bundle(decision: DecisionOutput) -> Dict[str, Any]:
         "source": {
             "observer": {"display": "DL-KG Reference Verification Prototype"},
         },
-        "entity": [
-            {"what": {"reference": f"Patient/{decision.patient_id}"}},
+        "entity": [{"what": patient_ref}] + ([
             {
                 "name": "RankedCandidates",
                 "detail": [
@@ -53,21 +77,23 @@ def build_fhir_bundle(decision: DecisionOutput) -> Dict[str, Any]:
                     for c in decision.ranked_candidates
                 ],
             },
-        ],
+        ] if decision.ranked_candidates else []),
     }
 
     provenance_resource = {
         "resourceType": "Provenance",
-        "target": [{"reference": f"Patient/{decision.patient_id}"}],
+        "text": _narrative(f"Provenance of RG-CDSS decision {decision.status} (primary pathway {decision.primary_pathway.drug_name})"),
+        "target": [patient_ref],
         "recorded": now_iso,
         "activity": {
             "coding": [
                 {
                     "system": "http://terminology.hl7.org/CodeSystem/v3-DataOperation",
                     "code": "CREATE",
-                    "display": "Deterministic DL-KG Pathway Evaluation",
+                    "display": "create",
                 }
-            ]
+            ],
+            "text": "Deterministic DL-KG pathway evaluation",
         },
         "agent": [
             {
@@ -76,6 +102,7 @@ def build_fhir_bundle(decision: DecisionOutput) -> Dict[str, Any]:
         ],
         "reason": [
             {
+                "coding": [{"system": "http://terminology.hl7.org/CodeSystem/v3-ActReason", "code": "TREAT", "display": "treatment"}],
                 "text": f"Decision state: {decision.status}; Primary pathway: {decision.primary_pathway.drug_name}",
             }
         ],
@@ -84,33 +111,31 @@ def build_fhir_bundle(decision: DecisionOutput) -> Dict[str, Any]:
     detected_issues = [
         {
             "resourceType": "DetectedIssue",
+            "text": _narrative(f"{rej['drug_name']} rejected at {rej['stage']}"),
             "status": "final",
             "severity": "high",
-            "patient": {"reference": f"Patient/{decision.patient_id}"},
+            "patient": patient_ref,
             "identifiedDateTime": now_iso,
             "detail": f"{rej['drug_name']} [{rej['stage']}]: {rej['reason']}",
         }
         for rej in decision.rejection_log
     ]
 
-    entries = [{"resource": audit_event}, {"resource": provenance_resource}] + [
-        {"resource": di} for di in detected_issues
-    ]
+    resources = [audit_event, provenance_resource] + detected_issues
 
     if decision.escalation_notice:
-        entries.append({
-            "resource": {
-                "resourceType": "CommunicationRequest",
-                "status": "active",
-                "priority": "stat",
-                "subject": {"reference": f"Patient/{decision.patient_id}"},
-                "payload": [{"contentString": decision.escalation_notice["action_required"]}],
-            }
+        resources.append({
+            "resourceType": "CommunicationRequest",
+            "text": _narrative("RG-CDSS abstained: escalation to ICU and clinical pharmacy review"),
+            "status": "active",
+            "priority": "stat",
+            "subject": patient_ref,
+            "payload": [{"contentString": decision.escalation_notice["action_required"]}],
         })
 
     return {
         "resourceType": "Bundle",
         "type": "collection",
         "timestamp": now_iso,
-        "entry": entries,
+        "entry": [{"fullUrl": f"urn:uuid:{uuid.uuid4()}", "resource": r} for r in resources],
     }

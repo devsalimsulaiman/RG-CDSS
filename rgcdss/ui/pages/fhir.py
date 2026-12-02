@@ -10,9 +10,10 @@ from rgcdss.ui import components as C
 
 
 def render(ctx) -> None:
-    st.markdown('<div class="defbox"><b>FHIR-style, not profile-validated.</b> A <i>collection</i> Bundle with one AuditEvent, one Provenance, '
+    st.markdown('<div class="defbox"><b>FHIR R4, base-validated.</b> A <i>collection</i> Bundle with one AuditEvent, one Provenance, '
                 "one DetectedIssue per blocked pathway and a CommunicationRequest on escalation. Resource shapes follow HL7 FHIR R4, "
-                "but the bundle has not been validated against R4 profiles.</div>", unsafe_allow_html=True)
+                "and since v1.6.0 the bundle passes the HL7 FHIR Validator against base R4 (0 errors; no terminology server, "
+                "no implementation-guide profiles).</div>", unsafe_allow_html=True)
     bundle = build_fhir_bundle(ctx.decision)
     by_type = {}
     for e in bundle["entry"]:

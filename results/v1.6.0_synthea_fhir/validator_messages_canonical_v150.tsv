@@ -1,0 +1,377 @@
+file	level	location	type	message
+case00.json	error	Bundle.entry[0].resource/*AuditEvent/null*/.type.code	CODEINVALID	Unknown code '110112' in the CodeSystem 'http://terminology.hl7.org/CodeSystem/audit-event-type' version '4.0.1'
+case00.json	warning	Bundle.entry[0].resource/*AuditEvent/null*/.type	CODEINVALID	The Coding provided (http://terminology.hl7.org/CodeSystem/audit-event-type#110112) was not found in the value set 'Audit Event ID' (http://hl7.org/fhir/ValueSet/audit-event-type|4.0.1), and a code SHALL come from this value set unless it has no suitable code (note that the validator cannot judge what is suitable).  (error message = The provided code 'http://terminology.hl7.org/CodeSystem/audit-event-type#110112 ('Query')' was not found in the value set 'http://hl7.org/fhir/ValueSet/audit-event-type|4.0.1'; Unknown code '110112' in the CodeSystem 'http://terminology.hl7.org/CodeSystem/audit-event-type' version '4.0.1')
+case00.json	error	Bundle.entry[0]	REQUIRED	Bundle entry missing fullUrl
+case00.json	error	Bundle.entry[0].resource/*AuditEvent/null*/.entity[0].what	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case00.json	error	Bundle.entry[0].resource/*AuditEvent/null*/.entity[0].what	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-WALKTHROUGH-01'
+case00.json	warning	Bundle.entry[0].resource/*AuditEvent/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case00.json	error	Bundle.entry[1]	REQUIRED	Bundle entry missing fullUrl
+case00.json	error	Bundle.entry[1].resource/*Provenance/null*/.target[0]	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case00.json	error	Bundle.entry[1].resource/*Provenance/null*/.target[0]	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-WALKTHROUGH-01'
+case00.json	warning	Bundle.entry[1].resource/*Provenance/null*/.reason[0]	CODEINVALID	No code provided, and a code should be provided from the value set 'V3 Value SetPurposeOfUse' (http://terminology.hl7.org/ValueSet/v3-PurposeOfUse|2014-03-26)
+case00.json	error	Bundle.entry[1].resource/*Provenance/null*/.activity.coding[0].display	INVALID	Wrong Display Name 'Deterministic DL-KG Pathway Evaluation' for http://terminology.hl7.org/CodeSystem/v3-DataOperation#CREATE. Valid display is 'create' (for the language(s) 'en-US')
+case00.json	warning	Bundle.entry[1].resource/*Provenance/null*/.activity	CODEINVALID	None of the codings provided are in the value set 'Provenance activity type' (http://hl7.org/fhir/ValueSet/provenance-activity-type|4.0.1), and a coding SHALL come from this value set unless it has no suitable code (note that the validator cannot judge what is suitable) (codes = http://terminology.hl7.org/CodeSystem/v3-DataOperation#CREATE)
+case00.json	warning	Bundle.entry[1].resource/*Provenance/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case00.json	error	Bundle.entry[2]	REQUIRED	Bundle entry missing fullUrl
+case00.json	error	Bundle.entry[2].resource/*DetectedIssue/null*/.patient	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case00.json	error	Bundle.entry[2].resource/*DetectedIssue/null*/.patient	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-WALKTHROUGH-01'
+case00.json	warning	Bundle.entry[2].resource/*DetectedIssue/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case00.json	error	Bundle.entry[3]	REQUIRED	Bundle entry missing fullUrl
+case00.json	error	Bundle.entry[3].resource/*DetectedIssue/null*/.patient	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case00.json	error	Bundle.entry[3].resource/*DetectedIssue/null*/.patient	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-WALKTHROUGH-01'
+case00.json	warning	Bundle.entry[3].resource/*DetectedIssue/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case00.json	error	Bundle.entry[0]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case00.json	error	Bundle.entry[1]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case00.json	error	Bundle.entry[2]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case00.json	error	Bundle.entry[3]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case01.json	error	Bundle.entry[0].resource/*AuditEvent/null*/.type.code	CODEINVALID	Unknown code '110112' in the CodeSystem 'http://terminology.hl7.org/CodeSystem/audit-event-type' version '4.0.1'
+case01.json	warning	Bundle.entry[0].resource/*AuditEvent/null*/.type	CODEINVALID	The Coding provided (http://terminology.hl7.org/CodeSystem/audit-event-type#110112) was not found in the value set 'Audit Event ID' (http://hl7.org/fhir/ValueSet/audit-event-type|4.0.1), and a code SHALL come from this value set unless it has no suitable code (note that the validator cannot judge what is suitable).  (error message = The provided code 'http://terminology.hl7.org/CodeSystem/audit-event-type#110112 ('Query')' was not found in the value set 'http://hl7.org/fhir/ValueSet/audit-event-type|4.0.1'; Unknown code '110112' in the CodeSystem 'http://terminology.hl7.org/CodeSystem/audit-event-type' version '4.0.1')
+case01.json	error	Bundle.entry[0]	REQUIRED	Bundle entry missing fullUrl
+case01.json	error	Bundle.entry[0].resource/*AuditEvent/null*/.entity[0].what	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case01.json	error	Bundle.entry[0].resource/*AuditEvent/null*/.entity[0].what	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-A'
+case01.json	warning	Bundle.entry[0].resource/*AuditEvent/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case01.json	error	Bundle.entry[1]	REQUIRED	Bundle entry missing fullUrl
+case01.json	error	Bundle.entry[1].resource/*Provenance/null*/.target[0]	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case01.json	error	Bundle.entry[1].resource/*Provenance/null*/.target[0]	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-A'
+case01.json	warning	Bundle.entry[1].resource/*Provenance/null*/.reason[0]	CODEINVALID	No code provided, and a code should be provided from the value set 'V3 Value SetPurposeOfUse' (http://terminology.hl7.org/ValueSet/v3-PurposeOfUse|2014-03-26)
+case01.json	error	Bundle.entry[1].resource/*Provenance/null*/.activity.coding[0].display	INVALID	Wrong Display Name 'Deterministic DL-KG Pathway Evaluation' for http://terminology.hl7.org/CodeSystem/v3-DataOperation#CREATE. Valid display is 'create' (for the language(s) 'en-US')
+case01.json	warning	Bundle.entry[1].resource/*Provenance/null*/.activity	CODEINVALID	None of the codings provided are in the value set 'Provenance activity type' (http://hl7.org/fhir/ValueSet/provenance-activity-type|4.0.1), and a coding SHALL come from this value set unless it has no suitable code (note that the validator cannot judge what is suitable) (codes = http://terminology.hl7.org/CodeSystem/v3-DataOperation#CREATE)
+case01.json	warning	Bundle.entry[1].resource/*Provenance/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case01.json	error	Bundle.entry[2]	REQUIRED	Bundle entry missing fullUrl
+case01.json	error	Bundle.entry[2].resource/*DetectedIssue/null*/.patient	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case01.json	error	Bundle.entry[2].resource/*DetectedIssue/null*/.patient	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-A'
+case01.json	warning	Bundle.entry[2].resource/*DetectedIssue/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case01.json	error	Bundle.entry[0]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case01.json	error	Bundle.entry[1]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case01.json	error	Bundle.entry[2]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case02.json	error	Bundle.entry[0].resource/*AuditEvent/null*/.type.code	CODEINVALID	Unknown code '110112' in the CodeSystem 'http://terminology.hl7.org/CodeSystem/audit-event-type' version '4.0.1'
+case02.json	warning	Bundle.entry[0].resource/*AuditEvent/null*/.type	CODEINVALID	The Coding provided (http://terminology.hl7.org/CodeSystem/audit-event-type#110112) was not found in the value set 'Audit Event ID' (http://hl7.org/fhir/ValueSet/audit-event-type|4.0.1), and a code SHALL come from this value set unless it has no suitable code (note that the validator cannot judge what is suitable).  (error message = The provided code 'http://terminology.hl7.org/CodeSystem/audit-event-type#110112 ('Query')' was not found in the value set 'http://hl7.org/fhir/ValueSet/audit-event-type|4.0.1'; Unknown code '110112' in the CodeSystem 'http://terminology.hl7.org/CodeSystem/audit-event-type' version '4.0.1')
+case02.json	error	Bundle.entry[0]	REQUIRED	Bundle entry missing fullUrl
+case02.json	error	Bundle.entry[0].resource/*AuditEvent/null*/.entity[0].what	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case02.json	error	Bundle.entry[0].resource/*AuditEvent/null*/.entity[0].what	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-B'
+case02.json	warning	Bundle.entry[0].resource/*AuditEvent/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case02.json	error	Bundle.entry[1]	REQUIRED	Bundle entry missing fullUrl
+case02.json	error	Bundle.entry[1].resource/*Provenance/null*/.target[0]	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case02.json	error	Bundle.entry[1].resource/*Provenance/null*/.target[0]	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-B'
+case02.json	warning	Bundle.entry[1].resource/*Provenance/null*/.reason[0]	CODEINVALID	No code provided, and a code should be provided from the value set 'V3 Value SetPurposeOfUse' (http://terminology.hl7.org/ValueSet/v3-PurposeOfUse|2014-03-26)
+case02.json	error	Bundle.entry[1].resource/*Provenance/null*/.activity.coding[0].display	INVALID	Wrong Display Name 'Deterministic DL-KG Pathway Evaluation' for http://terminology.hl7.org/CodeSystem/v3-DataOperation#CREATE. Valid display is 'create' (for the language(s) 'en-US')
+case02.json	warning	Bundle.entry[1].resource/*Provenance/null*/.activity	CODEINVALID	None of the codings provided are in the value set 'Provenance activity type' (http://hl7.org/fhir/ValueSet/provenance-activity-type|4.0.1), and a coding SHALL come from this value set unless it has no suitable code (note that the validator cannot judge what is suitable) (codes = http://terminology.hl7.org/CodeSystem/v3-DataOperation#CREATE)
+case02.json	warning	Bundle.entry[1].resource/*Provenance/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case02.json	error	Bundle.entry[2]	REQUIRED	Bundle entry missing fullUrl
+case02.json	error	Bundle.entry[2].resource/*DetectedIssue/null*/.patient	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case02.json	error	Bundle.entry[2].resource/*DetectedIssue/null*/.patient	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-B'
+case02.json	warning	Bundle.entry[2].resource/*DetectedIssue/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case02.json	error	Bundle.entry[3]	REQUIRED	Bundle entry missing fullUrl
+case02.json	error	Bundle.entry[3].resource/*DetectedIssue/null*/.patient	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case02.json	error	Bundle.entry[3].resource/*DetectedIssue/null*/.patient	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-B'
+case02.json	warning	Bundle.entry[3].resource/*DetectedIssue/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case02.json	error	Bundle.entry[0]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case02.json	error	Bundle.entry[1]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case02.json	error	Bundle.entry[2]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case02.json	error	Bundle.entry[3]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case03.json	error	Bundle.entry[0].resource/*AuditEvent/null*/.type.code	CODEINVALID	Unknown code '110112' in the CodeSystem 'http://terminology.hl7.org/CodeSystem/audit-event-type' version '4.0.1'
+case03.json	warning	Bundle.entry[0].resource/*AuditEvent/null*/.type	CODEINVALID	The Coding provided (http://terminology.hl7.org/CodeSystem/audit-event-type#110112) was not found in the value set 'Audit Event ID' (http://hl7.org/fhir/ValueSet/audit-event-type|4.0.1), and a code SHALL come from this value set unless it has no suitable code (note that the validator cannot judge what is suitable).  (error message = The provided code 'http://terminology.hl7.org/CodeSystem/audit-event-type#110112 ('Query')' was not found in the value set 'http://hl7.org/fhir/ValueSet/audit-event-type|4.0.1'; Unknown code '110112' in the CodeSystem 'http://terminology.hl7.org/CodeSystem/audit-event-type' version '4.0.1')
+case03.json	error	Bundle.entry[0]	REQUIRED	Bundle entry missing fullUrl
+case03.json	error	Bundle.entry[0].resource/*AuditEvent/null*/.entity[0].what	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case03.json	error	Bundle.entry[0].resource/*AuditEvent/null*/.entity[0].what	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-C'
+case03.json	warning	Bundle.entry[0].resource/*AuditEvent/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case03.json	error	Bundle.entry[1]	REQUIRED	Bundle entry missing fullUrl
+case03.json	error	Bundle.entry[1].resource/*Provenance/null*/.target[0]	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case03.json	error	Bundle.entry[1].resource/*Provenance/null*/.target[0]	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-C'
+case03.json	warning	Bundle.entry[1].resource/*Provenance/null*/.reason[0]	CODEINVALID	No code provided, and a code should be provided from the value set 'V3 Value SetPurposeOfUse' (http://terminology.hl7.org/ValueSet/v3-PurposeOfUse|2014-03-26)
+case03.json	error	Bundle.entry[1].resource/*Provenance/null*/.activity.coding[0].display	INVALID	Wrong Display Name 'Deterministic DL-KG Pathway Evaluation' for http://terminology.hl7.org/CodeSystem/v3-DataOperation#CREATE. Valid display is 'create' (for the language(s) 'en-US')
+case03.json	warning	Bundle.entry[1].resource/*Provenance/null*/.activity	CODEINVALID	None of the codings provided are in the value set 'Provenance activity type' (http://hl7.org/fhir/ValueSet/provenance-activity-type|4.0.1), and a coding SHALL come from this value set unless it has no suitable code (note that the validator cannot judge what is suitable) (codes = http://terminology.hl7.org/CodeSystem/v3-DataOperation#CREATE)
+case03.json	warning	Bundle.entry[1].resource/*Provenance/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case03.json	error	Bundle.entry[2]	REQUIRED	Bundle entry missing fullUrl
+case03.json	error	Bundle.entry[2].resource/*DetectedIssue/null*/.patient	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case03.json	error	Bundle.entry[2].resource/*DetectedIssue/null*/.patient	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-C'
+case03.json	warning	Bundle.entry[2].resource/*DetectedIssue/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case03.json	error	Bundle.entry[3]	REQUIRED	Bundle entry missing fullUrl
+case03.json	error	Bundle.entry[3].resource/*DetectedIssue/null*/.patient	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case03.json	error	Bundle.entry[3].resource/*DetectedIssue/null*/.patient	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-C'
+case03.json	warning	Bundle.entry[3].resource/*DetectedIssue/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case03.json	error	Bundle.entry[4]	REQUIRED	Bundle entry missing fullUrl
+case03.json	error	Bundle.entry[4].resource/*DetectedIssue/null*/.patient	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case03.json	error	Bundle.entry[4].resource/*DetectedIssue/null*/.patient	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-C'
+case03.json	warning	Bundle.entry[4].resource/*DetectedIssue/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case03.json	error	Bundle.entry[0]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case03.json	error	Bundle.entry[1]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case03.json	error	Bundle.entry[2]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case03.json	error	Bundle.entry[3]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case03.json	error	Bundle.entry[4]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case04.json	error	Bundle.entry[0].resource/*AuditEvent/null*/.type.code	CODEINVALID	Unknown code '110112' in the CodeSystem 'http://terminology.hl7.org/CodeSystem/audit-event-type' version '4.0.1'
+case04.json	warning	Bundle.entry[0].resource/*AuditEvent/null*/.type	CODEINVALID	The Coding provided (http://terminology.hl7.org/CodeSystem/audit-event-type#110112) was not found in the value set 'Audit Event ID' (http://hl7.org/fhir/ValueSet/audit-event-type|4.0.1), and a code SHALL come from this value set unless it has no suitable code (note that the validator cannot judge what is suitable).  (error message = The provided code 'http://terminology.hl7.org/CodeSystem/audit-event-type#110112 ('Query')' was not found in the value set 'http://hl7.org/fhir/ValueSet/audit-event-type|4.0.1'; Unknown code '110112' in the CodeSystem 'http://terminology.hl7.org/CodeSystem/audit-event-type' version '4.0.1')
+case04.json	error	Bundle.entry[0]	REQUIRED	Bundle entry missing fullUrl
+case04.json	error	Bundle.entry[0].resource/*AuditEvent/null*/.entity[0].what	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case04.json	error	Bundle.entry[0].resource/*AuditEvent/null*/.entity[0].what	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-D'
+case04.json	warning	Bundle.entry[0].resource/*AuditEvent/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case04.json	error	Bundle.entry[1]	REQUIRED	Bundle entry missing fullUrl
+case04.json	error	Bundle.entry[1].resource/*Provenance/null*/.target[0]	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case04.json	error	Bundle.entry[1].resource/*Provenance/null*/.target[0]	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-D'
+case04.json	warning	Bundle.entry[1].resource/*Provenance/null*/.reason[0]	CODEINVALID	No code provided, and a code should be provided from the value set 'V3 Value SetPurposeOfUse' (http://terminology.hl7.org/ValueSet/v3-PurposeOfUse|2014-03-26)
+case04.json	error	Bundle.entry[1].resource/*Provenance/null*/.activity.coding[0].display	INVALID	Wrong Display Name 'Deterministic DL-KG Pathway Evaluation' for http://terminology.hl7.org/CodeSystem/v3-DataOperation#CREATE. Valid display is 'create' (for the language(s) 'en-US')
+case04.json	warning	Bundle.entry[1].resource/*Provenance/null*/.activity	CODEINVALID	None of the codings provided are in the value set 'Provenance activity type' (http://hl7.org/fhir/ValueSet/provenance-activity-type|4.0.1), and a coding SHALL come from this value set unless it has no suitable code (note that the validator cannot judge what is suitable) (codes = http://terminology.hl7.org/CodeSystem/v3-DataOperation#CREATE)
+case04.json	warning	Bundle.entry[1].resource/*Provenance/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case04.json	error	Bundle.entry[2]	REQUIRED	Bundle entry missing fullUrl
+case04.json	error	Bundle.entry[2].resource/*DetectedIssue/null*/.patient	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case04.json	error	Bundle.entry[2].resource/*DetectedIssue/null*/.patient	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-D'
+case04.json	warning	Bundle.entry[2].resource/*DetectedIssue/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case04.json	error	Bundle.entry[3]	REQUIRED	Bundle entry missing fullUrl
+case04.json	error	Bundle.entry[3].resource/*DetectedIssue/null*/.patient	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case04.json	error	Bundle.entry[3].resource/*DetectedIssue/null*/.patient	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-D'
+case04.json	warning	Bundle.entry[3].resource/*DetectedIssue/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case04.json	error	Bundle.entry[0]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case04.json	error	Bundle.entry[1]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case04.json	error	Bundle.entry[2]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case04.json	error	Bundle.entry[3]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case05.json	error	Bundle.entry[0].resource.entity[1].detail	INVALID	Array cannot be empty - the property should not be present if it has no values
+case05.json	error	Bundle.entry[0].resource/*AuditEvent/null*/.type.code	CODEINVALID	Unknown code '110112' in the CodeSystem 'http://terminology.hl7.org/CodeSystem/audit-event-type' version '4.0.1'
+case05.json	warning	Bundle.entry[0].resource/*AuditEvent/null*/.type	CODEINVALID	The Coding provided (http://terminology.hl7.org/CodeSystem/audit-event-type#110112) was not found in the value set 'Audit Event ID' (http://hl7.org/fhir/ValueSet/audit-event-type|4.0.1), and a code SHALL come from this value set unless it has no suitable code (note that the validator cannot judge what is suitable).  (error message = The provided code 'http://terminology.hl7.org/CodeSystem/audit-event-type#110112 ('Query')' was not found in the value set 'http://hl7.org/fhir/ValueSet/audit-event-type|4.0.1'; Unknown code '110112' in the CodeSystem 'http://terminology.hl7.org/CodeSystem/audit-event-type' version '4.0.1')
+case05.json	error	Bundle.entry[0]	REQUIRED	Bundle entry missing fullUrl
+case05.json	error	Bundle.entry[0].resource/*AuditEvent/null*/.entity[0].what	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case05.json	error	Bundle.entry[0].resource/*AuditEvent/null*/.entity[0].what	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-E'
+case05.json	warning	Bundle.entry[0].resource/*AuditEvent/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case05.json	error	Bundle.entry[1]	REQUIRED	Bundle entry missing fullUrl
+case05.json	error	Bundle.entry[1].resource/*Provenance/null*/.target[0]	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case05.json	error	Bundle.entry[1].resource/*Provenance/null*/.target[0]	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-E'
+case05.json	warning	Bundle.entry[1].resource/*Provenance/null*/.reason[0]	CODEINVALID	No code provided, and a code should be provided from the value set 'V3 Value SetPurposeOfUse' (http://terminology.hl7.org/ValueSet/v3-PurposeOfUse|2014-03-26)
+case05.json	error	Bundle.entry[1].resource/*Provenance/null*/.activity.coding[0].display	INVALID	Wrong Display Name 'Deterministic DL-KG Pathway Evaluation' for http://terminology.hl7.org/CodeSystem/v3-DataOperation#CREATE. Valid display is 'create' (for the language(s) 'en-US')
+case05.json	warning	Bundle.entry[1].resource/*Provenance/null*/.activity	CODEINVALID	None of the codings provided are in the value set 'Provenance activity type' (http://hl7.org/fhir/ValueSet/provenance-activity-type|4.0.1), and a coding SHALL come from this value set unless it has no suitable code (note that the validator cannot judge what is suitable) (codes = http://terminology.hl7.org/CodeSystem/v3-DataOperation#CREATE)
+case05.json	warning	Bundle.entry[1].resource/*Provenance/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case05.json	error	Bundle.entry[2]	REQUIRED	Bundle entry missing fullUrl
+case05.json	error	Bundle.entry[2].resource/*DetectedIssue/null*/.patient	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case05.json	error	Bundle.entry[2].resource/*DetectedIssue/null*/.patient	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-E'
+case05.json	warning	Bundle.entry[2].resource/*DetectedIssue/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case05.json	error	Bundle.entry[3]	REQUIRED	Bundle entry missing fullUrl
+case05.json	error	Bundle.entry[3].resource/*DetectedIssue/null*/.patient	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case05.json	error	Bundle.entry[3].resource/*DetectedIssue/null*/.patient	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-E'
+case05.json	warning	Bundle.entry[3].resource/*DetectedIssue/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case05.json	error	Bundle.entry[4]	REQUIRED	Bundle entry missing fullUrl
+case05.json	error	Bundle.entry[4].resource/*DetectedIssue/null*/.patient	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case05.json	error	Bundle.entry[4].resource/*DetectedIssue/null*/.patient	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-E'
+case05.json	warning	Bundle.entry[4].resource/*DetectedIssue/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case05.json	error	Bundle.entry[5]	REQUIRED	Bundle entry missing fullUrl
+case05.json	error	Bundle.entry[5].resource/*CommunicationRequest/null*/.subject	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case05.json	error	Bundle.entry[5].resource/*CommunicationRequest/null*/.subject	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-E'
+case05.json	warning	Bundle.entry[5].resource/*CommunicationRequest/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case05.json	error	Bundle.entry[0]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case05.json	error	Bundle.entry[1]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case05.json	error	Bundle.entry[2]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case05.json	error	Bundle.entry[3]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case05.json	error	Bundle.entry[4]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case05.json	error	Bundle.entry[5]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case06.json	error	Bundle.entry[0].resource.entity[1].detail	INVALID	Array cannot be empty - the property should not be present if it has no values
+case06.json	error	Bundle.entry[0].resource/*AuditEvent/null*/.type.code	CODEINVALID	Unknown code '110112' in the CodeSystem 'http://terminology.hl7.org/CodeSystem/audit-event-type' version '4.0.1'
+case06.json	warning	Bundle.entry[0].resource/*AuditEvent/null*/.type	CODEINVALID	The Coding provided (http://terminology.hl7.org/CodeSystem/audit-event-type#110112) was not found in the value set 'Audit Event ID' (http://hl7.org/fhir/ValueSet/audit-event-type|4.0.1), and a code SHALL come from this value set unless it has no suitable code (note that the validator cannot judge what is suitable).  (error message = The provided code 'http://terminology.hl7.org/CodeSystem/audit-event-type#110112 ('Query')' was not found in the value set 'http://hl7.org/fhir/ValueSet/audit-event-type|4.0.1'; Unknown code '110112' in the CodeSystem 'http://terminology.hl7.org/CodeSystem/audit-event-type' version '4.0.1')
+case06.json	error	Bundle.entry[0]	REQUIRED	Bundle entry missing fullUrl
+case06.json	error	Bundle.entry[0].resource/*AuditEvent/null*/.entity[0].what	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case06.json	error	Bundle.entry[0].resource/*AuditEvent/null*/.entity[0].what	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-F'
+case06.json	warning	Bundle.entry[0].resource/*AuditEvent/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case06.json	error	Bundle.entry[1]	REQUIRED	Bundle entry missing fullUrl
+case06.json	error	Bundle.entry[1].resource/*Provenance/null*/.target[0]	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case06.json	error	Bundle.entry[1].resource/*Provenance/null*/.target[0]	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-F'
+case06.json	warning	Bundle.entry[1].resource/*Provenance/null*/.reason[0]	CODEINVALID	No code provided, and a code should be provided from the value set 'V3 Value SetPurposeOfUse' (http://terminology.hl7.org/ValueSet/v3-PurposeOfUse|2014-03-26)
+case06.json	error	Bundle.entry[1].resource/*Provenance/null*/.activity.coding[0].display	INVALID	Wrong Display Name 'Deterministic DL-KG Pathway Evaluation' for http://terminology.hl7.org/CodeSystem/v3-DataOperation#CREATE. Valid display is 'create' (for the language(s) 'en-US')
+case06.json	warning	Bundle.entry[1].resource/*Provenance/null*/.activity	CODEINVALID	None of the codings provided are in the value set 'Provenance activity type' (http://hl7.org/fhir/ValueSet/provenance-activity-type|4.0.1), and a coding SHALL come from this value set unless it has no suitable code (note that the validator cannot judge what is suitable) (codes = http://terminology.hl7.org/CodeSystem/v3-DataOperation#CREATE)
+case06.json	warning	Bundle.entry[1].resource/*Provenance/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case06.json	error	Bundle.entry[2]	REQUIRED	Bundle entry missing fullUrl
+case06.json	error	Bundle.entry[2].resource/*DetectedIssue/null*/.patient	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case06.json	error	Bundle.entry[2].resource/*DetectedIssue/null*/.patient	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-F'
+case06.json	warning	Bundle.entry[2].resource/*DetectedIssue/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case06.json	error	Bundle.entry[3]	REQUIRED	Bundle entry missing fullUrl
+case06.json	error	Bundle.entry[3].resource/*DetectedIssue/null*/.patient	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case06.json	error	Bundle.entry[3].resource/*DetectedIssue/null*/.patient	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-F'
+case06.json	warning	Bundle.entry[3].resource/*DetectedIssue/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case06.json	error	Bundle.entry[4]	REQUIRED	Bundle entry missing fullUrl
+case06.json	error	Bundle.entry[4].resource/*DetectedIssue/null*/.patient	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case06.json	error	Bundle.entry[4].resource/*DetectedIssue/null*/.patient	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-F'
+case06.json	warning	Bundle.entry[4].resource/*DetectedIssue/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case06.json	error	Bundle.entry[5]	REQUIRED	Bundle entry missing fullUrl
+case06.json	error	Bundle.entry[5].resource/*DetectedIssue/null*/.patient	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case06.json	error	Bundle.entry[5].resource/*DetectedIssue/null*/.patient	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-F'
+case06.json	warning	Bundle.entry[5].resource/*DetectedIssue/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case06.json	error	Bundle.entry[6]	REQUIRED	Bundle entry missing fullUrl
+case06.json	error	Bundle.entry[6].resource/*CommunicationRequest/null*/.subject	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case06.json	error	Bundle.entry[6].resource/*CommunicationRequest/null*/.subject	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-F'
+case06.json	warning	Bundle.entry[6].resource/*CommunicationRequest/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case06.json	error	Bundle.entry[0]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case06.json	error	Bundle.entry[1]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case06.json	error	Bundle.entry[2]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case06.json	error	Bundle.entry[3]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case06.json	error	Bundle.entry[4]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case06.json	error	Bundle.entry[5]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case06.json	error	Bundle.entry[6]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case07.json	error	Bundle.entry[0].resource.entity[1].detail	INVALID	Array cannot be empty - the property should not be present if it has no values
+case07.json	error	Bundle.entry[0].resource/*AuditEvent/null*/.type.code	CODEINVALID	Unknown code '110112' in the CodeSystem 'http://terminology.hl7.org/CodeSystem/audit-event-type' version '4.0.1'
+case07.json	warning	Bundle.entry[0].resource/*AuditEvent/null*/.type	CODEINVALID	The Coding provided (http://terminology.hl7.org/CodeSystem/audit-event-type#110112) was not found in the value set 'Audit Event ID' (http://hl7.org/fhir/ValueSet/audit-event-type|4.0.1), and a code SHALL come from this value set unless it has no suitable code (note that the validator cannot judge what is suitable).  (error message = The provided code 'http://terminology.hl7.org/CodeSystem/audit-event-type#110112 ('Query')' was not found in the value set 'http://hl7.org/fhir/ValueSet/audit-event-type|4.0.1'; Unknown code '110112' in the CodeSystem 'http://terminology.hl7.org/CodeSystem/audit-event-type' version '4.0.1')
+case07.json	error	Bundle.entry[0]	REQUIRED	Bundle entry missing fullUrl
+case07.json	error	Bundle.entry[0].resource/*AuditEvent/null*/.entity[0].what	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case07.json	error	Bundle.entry[0].resource/*AuditEvent/null*/.entity[0].what	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-G'
+case07.json	warning	Bundle.entry[0].resource/*AuditEvent/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case07.json	error	Bundle.entry[1]	REQUIRED	Bundle entry missing fullUrl
+case07.json	error	Bundle.entry[1].resource/*Provenance/null*/.target[0]	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case07.json	error	Bundle.entry[1].resource/*Provenance/null*/.target[0]	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-G'
+case07.json	warning	Bundle.entry[1].resource/*Provenance/null*/.reason[0]	CODEINVALID	No code provided, and a code should be provided from the value set 'V3 Value SetPurposeOfUse' (http://terminology.hl7.org/ValueSet/v3-PurposeOfUse|2014-03-26)
+case07.json	error	Bundle.entry[1].resource/*Provenance/null*/.activity.coding[0].display	INVALID	Wrong Display Name 'Deterministic DL-KG Pathway Evaluation' for http://terminology.hl7.org/CodeSystem/v3-DataOperation#CREATE. Valid display is 'create' (for the language(s) 'en-US')
+case07.json	warning	Bundle.entry[1].resource/*Provenance/null*/.activity	CODEINVALID	None of the codings provided are in the value set 'Provenance activity type' (http://hl7.org/fhir/ValueSet/provenance-activity-type|4.0.1), and a coding SHALL come from this value set unless it has no suitable code (note that the validator cannot judge what is suitable) (codes = http://terminology.hl7.org/CodeSystem/v3-DataOperation#CREATE)
+case07.json	warning	Bundle.entry[1].resource/*Provenance/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case07.json	error	Bundle.entry[2]	REQUIRED	Bundle entry missing fullUrl
+case07.json	error	Bundle.entry[2].resource/*DetectedIssue/null*/.patient	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case07.json	error	Bundle.entry[2].resource/*DetectedIssue/null*/.patient	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-G'
+case07.json	warning	Bundle.entry[2].resource/*DetectedIssue/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case07.json	error	Bundle.entry[3]	REQUIRED	Bundle entry missing fullUrl
+case07.json	error	Bundle.entry[3].resource/*DetectedIssue/null*/.patient	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case07.json	error	Bundle.entry[3].resource/*DetectedIssue/null*/.patient	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-G'
+case07.json	warning	Bundle.entry[3].resource/*DetectedIssue/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case07.json	error	Bundle.entry[4]	REQUIRED	Bundle entry missing fullUrl
+case07.json	error	Bundle.entry[4].resource/*DetectedIssue/null*/.patient	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case07.json	error	Bundle.entry[4].resource/*DetectedIssue/null*/.patient	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-G'
+case07.json	warning	Bundle.entry[4].resource/*DetectedIssue/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case07.json	error	Bundle.entry[5]	REQUIRED	Bundle entry missing fullUrl
+case07.json	error	Bundle.entry[5].resource/*DetectedIssue/null*/.patient	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case07.json	error	Bundle.entry[5].resource/*DetectedIssue/null*/.patient	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-G'
+case07.json	warning	Bundle.entry[5].resource/*DetectedIssue/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case07.json	error	Bundle.entry[6]	REQUIRED	Bundle entry missing fullUrl
+case07.json	error	Bundle.entry[6].resource/*CommunicationRequest/null*/.subject	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case07.json	error	Bundle.entry[6].resource/*CommunicationRequest/null*/.subject	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-G'
+case07.json	warning	Bundle.entry[6].resource/*CommunicationRequest/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case07.json	error	Bundle.entry[0]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case07.json	error	Bundle.entry[1]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case07.json	error	Bundle.entry[2]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case07.json	error	Bundle.entry[3]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case07.json	error	Bundle.entry[4]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case07.json	error	Bundle.entry[5]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case07.json	error	Bundle.entry[6]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case08.json	error	Bundle.entry[0].resource.entity[1].detail	INVALID	Array cannot be empty - the property should not be present if it has no values
+case08.json	error	Bundle.entry[0].resource/*AuditEvent/null*/.type.code	CODEINVALID	Unknown code '110112' in the CodeSystem 'http://terminology.hl7.org/CodeSystem/audit-event-type' version '4.0.1'
+case08.json	warning	Bundle.entry[0].resource/*AuditEvent/null*/.type	CODEINVALID	The Coding provided (http://terminology.hl7.org/CodeSystem/audit-event-type#110112) was not found in the value set 'Audit Event ID' (http://hl7.org/fhir/ValueSet/audit-event-type|4.0.1), and a code SHALL come from this value set unless it has no suitable code (note that the validator cannot judge what is suitable).  (error message = The provided code 'http://terminology.hl7.org/CodeSystem/audit-event-type#110112 ('Query')' was not found in the value set 'http://hl7.org/fhir/ValueSet/audit-event-type|4.0.1'; Unknown code '110112' in the CodeSystem 'http://terminology.hl7.org/CodeSystem/audit-event-type' version '4.0.1')
+case08.json	error	Bundle.entry[0]	REQUIRED	Bundle entry missing fullUrl
+case08.json	error	Bundle.entry[0].resource/*AuditEvent/null*/.entity[0].what	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case08.json	error	Bundle.entry[0].resource/*AuditEvent/null*/.entity[0].what	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-H'
+case08.json	warning	Bundle.entry[0].resource/*AuditEvent/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case08.json	error	Bundle.entry[1]	REQUIRED	Bundle entry missing fullUrl
+case08.json	error	Bundle.entry[1].resource/*Provenance/null*/.target[0]	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case08.json	error	Bundle.entry[1].resource/*Provenance/null*/.target[0]	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-H'
+case08.json	warning	Bundle.entry[1].resource/*Provenance/null*/.reason[0]	CODEINVALID	No code provided, and a code should be provided from the value set 'V3 Value SetPurposeOfUse' (http://terminology.hl7.org/ValueSet/v3-PurposeOfUse|2014-03-26)
+case08.json	error	Bundle.entry[1].resource/*Provenance/null*/.activity.coding[0].display	INVALID	Wrong Display Name 'Deterministic DL-KG Pathway Evaluation' for http://terminology.hl7.org/CodeSystem/v3-DataOperation#CREATE. Valid display is 'create' (for the language(s) 'en-US')
+case08.json	warning	Bundle.entry[1].resource/*Provenance/null*/.activity	CODEINVALID	None of the codings provided are in the value set 'Provenance activity type' (http://hl7.org/fhir/ValueSet/provenance-activity-type|4.0.1), and a coding SHALL come from this value set unless it has no suitable code (note that the validator cannot judge what is suitable) (codes = http://terminology.hl7.org/CodeSystem/v3-DataOperation#CREATE)
+case08.json	warning	Bundle.entry[1].resource/*Provenance/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case08.json	error	Bundle.entry[2]	REQUIRED	Bundle entry missing fullUrl
+case08.json	error	Bundle.entry[2].resource/*DetectedIssue/null*/.patient	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case08.json	error	Bundle.entry[2].resource/*DetectedIssue/null*/.patient	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-H'
+case08.json	warning	Bundle.entry[2].resource/*DetectedIssue/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case08.json	error	Bundle.entry[3]	REQUIRED	Bundle entry missing fullUrl
+case08.json	error	Bundle.entry[3].resource/*DetectedIssue/null*/.patient	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case08.json	error	Bundle.entry[3].resource/*DetectedIssue/null*/.patient	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-H'
+case08.json	warning	Bundle.entry[3].resource/*DetectedIssue/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case08.json	error	Bundle.entry[4]	REQUIRED	Bundle entry missing fullUrl
+case08.json	error	Bundle.entry[4].resource/*DetectedIssue/null*/.patient	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case08.json	error	Bundle.entry[4].resource/*DetectedIssue/null*/.patient	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-H'
+case08.json	warning	Bundle.entry[4].resource/*DetectedIssue/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case08.json	error	Bundle.entry[5]	REQUIRED	Bundle entry missing fullUrl
+case08.json	error	Bundle.entry[5].resource/*CommunicationRequest/null*/.subject	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case08.json	error	Bundle.entry[5].resource/*CommunicationRequest/null*/.subject	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-H'
+case08.json	warning	Bundle.entry[5].resource/*CommunicationRequest/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case08.json	error	Bundle.entry[0]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case08.json	error	Bundle.entry[1]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case08.json	error	Bundle.entry[2]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case08.json	error	Bundle.entry[3]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case08.json	error	Bundle.entry[4]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case08.json	error	Bundle.entry[5]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case09.json	error	Bundle.entry[0].resource.entity[1].detail	INVALID	Array cannot be empty - the property should not be present if it has no values
+case09.json	error	Bundle.entry[0].resource/*AuditEvent/null*/.type.code	CODEINVALID	Unknown code '110112' in the CodeSystem 'http://terminology.hl7.org/CodeSystem/audit-event-type' version '4.0.1'
+case09.json	warning	Bundle.entry[0].resource/*AuditEvent/null*/.type	CODEINVALID	The Coding provided (http://terminology.hl7.org/CodeSystem/audit-event-type#110112) was not found in the value set 'Audit Event ID' (http://hl7.org/fhir/ValueSet/audit-event-type|4.0.1), and a code SHALL come from this value set unless it has no suitable code (note that the validator cannot judge what is suitable).  (error message = The provided code 'http://terminology.hl7.org/CodeSystem/audit-event-type#110112 ('Query')' was not found in the value set 'http://hl7.org/fhir/ValueSet/audit-event-type|4.0.1'; Unknown code '110112' in the CodeSystem 'http://terminology.hl7.org/CodeSystem/audit-event-type' version '4.0.1')
+case09.json	error	Bundle.entry[0]	REQUIRED	Bundle entry missing fullUrl
+case09.json	error	Bundle.entry[0].resource/*AuditEvent/null*/.entity[0].what	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case09.json	error	Bundle.entry[0].resource/*AuditEvent/null*/.entity[0].what	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-I'
+case09.json	warning	Bundle.entry[0].resource/*AuditEvent/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case09.json	error	Bundle.entry[1]	REQUIRED	Bundle entry missing fullUrl
+case09.json	error	Bundle.entry[1].resource/*Provenance/null*/.target[0]	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case09.json	error	Bundle.entry[1].resource/*Provenance/null*/.target[0]	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-I'
+case09.json	warning	Bundle.entry[1].resource/*Provenance/null*/.reason[0]	CODEINVALID	No code provided, and a code should be provided from the value set 'V3 Value SetPurposeOfUse' (http://terminology.hl7.org/ValueSet/v3-PurposeOfUse|2014-03-26)
+case09.json	error	Bundle.entry[1].resource/*Provenance/null*/.activity.coding[0].display	INVALID	Wrong Display Name 'Deterministic DL-KG Pathway Evaluation' for http://terminology.hl7.org/CodeSystem/v3-DataOperation#CREATE. Valid display is 'create' (for the language(s) 'en-US')
+case09.json	warning	Bundle.entry[1].resource/*Provenance/null*/.activity	CODEINVALID	None of the codings provided are in the value set 'Provenance activity type' (http://hl7.org/fhir/ValueSet/provenance-activity-type|4.0.1), and a coding SHALL come from this value set unless it has no suitable code (note that the validator cannot judge what is suitable) (codes = http://terminology.hl7.org/CodeSystem/v3-DataOperation#CREATE)
+case09.json	warning	Bundle.entry[1].resource/*Provenance/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case09.json	error	Bundle.entry[2]	REQUIRED	Bundle entry missing fullUrl
+case09.json	error	Bundle.entry[2].resource/*DetectedIssue/null*/.patient	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case09.json	error	Bundle.entry[2].resource/*DetectedIssue/null*/.patient	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-I'
+case09.json	warning	Bundle.entry[2].resource/*DetectedIssue/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case09.json	error	Bundle.entry[3]	REQUIRED	Bundle entry missing fullUrl
+case09.json	error	Bundle.entry[3].resource/*DetectedIssue/null*/.patient	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case09.json	error	Bundle.entry[3].resource/*DetectedIssue/null*/.patient	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-I'
+case09.json	warning	Bundle.entry[3].resource/*DetectedIssue/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case09.json	error	Bundle.entry[4]	REQUIRED	Bundle entry missing fullUrl
+case09.json	error	Bundle.entry[4].resource/*DetectedIssue/null*/.patient	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case09.json	error	Bundle.entry[4].resource/*DetectedIssue/null*/.patient	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-I'
+case09.json	warning	Bundle.entry[4].resource/*DetectedIssue/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case09.json	error	Bundle.entry[5]	REQUIRED	Bundle entry missing fullUrl
+case09.json	error	Bundle.entry[5].resource/*DetectedIssue/null*/.patient	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case09.json	error	Bundle.entry[5].resource/*DetectedIssue/null*/.patient	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-I'
+case09.json	warning	Bundle.entry[5].resource/*DetectedIssue/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case09.json	error	Bundle.entry[6]	REQUIRED	Bundle entry missing fullUrl
+case09.json	error	Bundle.entry[6].resource/*CommunicationRequest/null*/.subject	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case09.json	error	Bundle.entry[6].resource/*CommunicationRequest/null*/.subject	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-I'
+case09.json	warning	Bundle.entry[6].resource/*CommunicationRequest/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case09.json	error	Bundle.entry[0]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case09.json	error	Bundle.entry[1]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case09.json	error	Bundle.entry[2]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case09.json	error	Bundle.entry[3]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case09.json	error	Bundle.entry[4]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case09.json	error	Bundle.entry[5]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case09.json	error	Bundle.entry[6]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case10.json	error	Bundle.entry[0].resource.entity[1].detail	INVALID	Array cannot be empty - the property should not be present if it has no values
+case10.json	error	Bundle.entry[0].resource/*AuditEvent/null*/.type.code	CODEINVALID	Unknown code '110112' in the CodeSystem 'http://terminology.hl7.org/CodeSystem/audit-event-type' version '4.0.1'
+case10.json	warning	Bundle.entry[0].resource/*AuditEvent/null*/.type	CODEINVALID	The Coding provided (http://terminology.hl7.org/CodeSystem/audit-event-type#110112) was not found in the value set 'Audit Event ID' (http://hl7.org/fhir/ValueSet/audit-event-type|4.0.1), and a code SHALL come from this value set unless it has no suitable code (note that the validator cannot judge what is suitable).  (error message = The provided code 'http://terminology.hl7.org/CodeSystem/audit-event-type#110112 ('Query')' was not found in the value set 'http://hl7.org/fhir/ValueSet/audit-event-type|4.0.1'; Unknown code '110112' in the CodeSystem 'http://terminology.hl7.org/CodeSystem/audit-event-type' version '4.0.1')
+case10.json	error	Bundle.entry[0]	REQUIRED	Bundle entry missing fullUrl
+case10.json	error	Bundle.entry[0].resource/*AuditEvent/null*/.entity[0].what	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case10.json	error	Bundle.entry[0].resource/*AuditEvent/null*/.entity[0].what	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-J'
+case10.json	warning	Bundle.entry[0].resource/*AuditEvent/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case10.json	error	Bundle.entry[1]	REQUIRED	Bundle entry missing fullUrl
+case10.json	error	Bundle.entry[1].resource/*Provenance/null*/.target[0]	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case10.json	error	Bundle.entry[1].resource/*Provenance/null*/.target[0]	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-J'
+case10.json	warning	Bundle.entry[1].resource/*Provenance/null*/.reason[0]	CODEINVALID	No code provided, and a code should be provided from the value set 'V3 Value SetPurposeOfUse' (http://terminology.hl7.org/ValueSet/v3-PurposeOfUse|2014-03-26)
+case10.json	error	Bundle.entry[1].resource/*Provenance/null*/.activity.coding[0].display	INVALID	Wrong Display Name 'Deterministic DL-KG Pathway Evaluation' for http://terminology.hl7.org/CodeSystem/v3-DataOperation#CREATE. Valid display is 'create' (for the language(s) 'en-US')
+case10.json	warning	Bundle.entry[1].resource/*Provenance/null*/.activity	CODEINVALID	None of the codings provided are in the value set 'Provenance activity type' (http://hl7.org/fhir/ValueSet/provenance-activity-type|4.0.1), and a coding SHALL come from this value set unless it has no suitable code (note that the validator cannot judge what is suitable) (codes = http://terminology.hl7.org/CodeSystem/v3-DataOperation#CREATE)
+case10.json	warning	Bundle.entry[1].resource/*Provenance/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case10.json	error	Bundle.entry[2]	REQUIRED	Bundle entry missing fullUrl
+case10.json	error	Bundle.entry[2].resource/*DetectedIssue/null*/.patient	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case10.json	error	Bundle.entry[2].resource/*DetectedIssue/null*/.patient	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-J'
+case10.json	warning	Bundle.entry[2].resource/*DetectedIssue/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case10.json	error	Bundle.entry[3]	REQUIRED	Bundle entry missing fullUrl
+case10.json	error	Bundle.entry[3].resource/*DetectedIssue/null*/.patient	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case10.json	error	Bundle.entry[3].resource/*DetectedIssue/null*/.patient	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-J'
+case10.json	warning	Bundle.entry[3].resource/*DetectedIssue/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case10.json	error	Bundle.entry[4]	REQUIRED	Bundle entry missing fullUrl
+case10.json	error	Bundle.entry[4].resource/*DetectedIssue/null*/.patient	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case10.json	error	Bundle.entry[4].resource/*DetectedIssue/null*/.patient	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-J'
+case10.json	warning	Bundle.entry[4].resource/*DetectedIssue/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case10.json	error	Bundle.entry[5]	REQUIRED	Bundle entry missing fullUrl
+case10.json	error	Bundle.entry[5].resource/*DetectedIssue/null*/.patient	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case10.json	error	Bundle.entry[5].resource/*DetectedIssue/null*/.patient	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-J'
+case10.json	warning	Bundle.entry[5].resource/*DetectedIssue/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case10.json	error	Bundle.entry[6]	REQUIRED	Bundle entry missing fullUrl
+case10.json	error	Bundle.entry[6].resource/*CommunicationRequest/null*/.subject	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case10.json	error	Bundle.entry[6].resource/*CommunicationRequest/null*/.subject	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-J'
+case10.json	warning	Bundle.entry[6].resource/*CommunicationRequest/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case10.json	error	Bundle.entry[0]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case10.json	error	Bundle.entry[1]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case10.json	error	Bundle.entry[2]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case10.json	error	Bundle.entry[3]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case10.json	error	Bundle.entry[4]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case10.json	error	Bundle.entry[5]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case10.json	error	Bundle.entry[6]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case11.json	error	Bundle.entry[0].resource/*AuditEvent/null*/.type.code	CODEINVALID	Unknown code '110112' in the CodeSystem 'http://terminology.hl7.org/CodeSystem/audit-event-type' version '4.0.1'
+case11.json	warning	Bundle.entry[0].resource/*AuditEvent/null*/.type	CODEINVALID	The Coding provided (http://terminology.hl7.org/CodeSystem/audit-event-type#110112) was not found in the value set 'Audit Event ID' (http://hl7.org/fhir/ValueSet/audit-event-type|4.0.1), and a code SHALL come from this value set unless it has no suitable code (note that the validator cannot judge what is suitable).  (error message = The provided code 'http://terminology.hl7.org/CodeSystem/audit-event-type#110112 ('Query')' was not found in the value set 'http://hl7.org/fhir/ValueSet/audit-event-type|4.0.1'; Unknown code '110112' in the CodeSystem 'http://terminology.hl7.org/CodeSystem/audit-event-type' version '4.0.1')
+case11.json	error	Bundle.entry[0]	REQUIRED	Bundle entry missing fullUrl
+case11.json	error	Bundle.entry[0].resource/*AuditEvent/null*/.entity[0].what	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case11.json	error	Bundle.entry[0].resource/*AuditEvent/null*/.entity[0].what	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-K'
+case11.json	warning	Bundle.entry[0].resource/*AuditEvent/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case11.json	error	Bundle.entry[1]	REQUIRED	Bundle entry missing fullUrl
+case11.json	error	Bundle.entry[1].resource/*Provenance/null*/.target[0]	REQUIRED	Relative Reference appears inside Bundle whose entry is missing a fullUrl
+case11.json	error	Bundle.entry[1].resource/*Provenance/null*/.target[0]	STRUCTURE	Unable to resolve resource with reference 'Patient/PT-SCEN-K'
+case11.json	warning	Bundle.entry[1].resource/*Provenance/null*/.reason[0]	CODEINVALID	No code provided, and a code should be provided from the value set 'V3 Value SetPurposeOfUse' (http://terminology.hl7.org/ValueSet/v3-PurposeOfUse|2014-03-26)
+case11.json	error	Bundle.entry[1].resource/*Provenance/null*/.activity.coding[0].display	INVALID	Wrong Display Name 'Deterministic DL-KG Pathway Evaluation' for http://terminology.hl7.org/CodeSystem/v3-DataOperation#CREATE. Valid display is 'create' (for the language(s) 'en-US')
+case11.json	warning	Bundle.entry[1].resource/*Provenance/null*/.activity	CODEINVALID	None of the codings provided are in the value set 'Provenance activity type' (http://hl7.org/fhir/ValueSet/provenance-activity-type|4.0.1), and a coding SHALL come from this value set unless it has no suitable code (note that the validator cannot judge what is suitable) (codes = http://terminology.hl7.org/CodeSystem/v3-DataOperation#CREATE)
+case11.json	warning	Bundle.entry[1].resource/*Provenance/null*/	INVARIANT	Constraint failed: dom-6: 'A resource should have narrative for robust management' (defined in http://hl7.org/fhir/StructureDefinition/DomainResource) (Best Practice Recommendation)
+case11.json	error	Bundle.entry[0]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry
+case11.json	error	Bundle.entry[1]	INVALID	Except for transactions and batches, each entry in a Bundle must have a fullUrl which is the identity of the resource in the entry

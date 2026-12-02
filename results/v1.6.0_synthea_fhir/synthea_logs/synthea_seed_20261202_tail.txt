@@ -1,0 +1,40 @@
+1491 -- Benjam?n452 Uribe503 (12 y/o M) Lowell, Massachusetts  (16181)
+Waiting for threads to finish... java.util.concurrent.ThreadPoolExecutor@7c5df615[Shutting down, pool size = 4, active threads = 4, queued tasks = 8, completed tasks = 1488]
+java.nio.file.InvalidPathException: Malformed input or input contains unmappable characters: Benjam?n452_Uribe503_2c72ee7c-43b7-c8b5-4935-edb34bc23da6.json
+	at java.base/sun.nio.fs.UnixPath.encode(UnixPath.java:129)
+	at java.base/sun.nio.fs.UnixPath.<init>(UnixPath.java:76)
+	at java.base/sun.nio.fs.UnixFileSystem.getPath(UnixFileSystem.java:313)
+	at java.base/java.nio.file.Path.resolve(Path.java:516)
+	at org.mitre.synthea.export.Exporter.exportRecord(Exporter.java:369)
+	at org.mitre.synthea.export.Exporter.export(Exporter.java:269)
+	at org.mitre.synthea.engine.Generator.generatePerson(Generator.java:606)
+	at org.mitre.synthea.engine.Generator.lambda$run$5(Generator.java:441)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+1494 -- Laci507 Stiedemann542 (18 y/o F) Boston, Massachusetts  (24454)
+1493 -- Marshall526 Harber290 (52 y/o M) Norton, Massachusetts  (72710)
+1492 -- Darryl392 Gleason633 (34 y/o M) Marblehead, Massachusetts  (47512)
+1497 -- Aurea194 Kiehn525 (15 y/o F) Randolph, Massachusetts  (20712)
+1496 -- Bethany501 Stacia109 Denesik803 (35 y/o F) Spencer, Massachusetts  (50079)
+1498 -- Ivonne773 Margrett284 Lowe577 (45 y/o F) Sterling, Massachusetts  (63225)
+1499 -- Raelene218 Susan422 Schroeder447 (58 y/o F) Buzzards Bay, Massachusetts  (81242)
+1495 -- Thaddeus38 Grimes165 (102 y/o M) Arlington, Massachusetts  (144321)
+1500 -- Stefan297 Balistreri607 (62 y/o M) Medford, Massachusetts DECEASED (84498)
+1500 -- Arlie183 Schamberger479 (64 y/o M) Medford, Massachusetts  (87780)
+1485 -- Veta780 Refugia211 Lubowitz58 (85 y/o F) Middleborough, Massachusetts DECEASED (121197)
+1485 -- Tammara379 Bauch723 (91 y/o F) Middleborough, Massachusetts DECEASED (129942)
+1485 -- Vanna750 Suzanna632 Okuneva707 (77 y/o F) Middleborough, Massachusetts DECEASED (115660)
+1485 -- Darcey370 Rachel885 Zboncak558 (74 y/o F) Middleborough, Massachusetts DECEASED (106318)
+1485 -- Frank378 Noma845 Christiansen251 (91 y/o F) Middleborough, Massachusetts DECEASED (131632)
+1485 -- Kymberly381 Lanita675 Ratke343 (80 y/o F) Middleborough, Massachusetts DECEASED (113896)
+1485 -- Melanie283 Tora746 Konopelski743 (97 y/o F) Middleborough, Massachusetts  (209469)
+Records: total=1721, alive=1498, dead=223
+RNG=1500
+Clinician RNG=5642
+
+You've just generated 1721 patients! We're happy to know Synthea is helping you with your project.
+Like what we're doing? Synthea is an open-source project, and your support helps us keep building.
+Please consider ]8;;https://github.com/sponsors/synthetichealthmaking a donation]8;; (https://github.com/sponsors/synthetichealth).
+

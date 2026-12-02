@@ -1,0 +1,40 @@
+1471 -- Gil594 Kuhic920 (27 y/o M) Concord, Massachusetts  (37251)
+1472 -- Heriberto162 Sanford861 (11 y/o M) East Douglas, Massachusetts  (15681)
+1473 -- Jaye603 Katherine209 Krajcik437 (60 y/o F) Easton, Massachusetts  (83082)
+1474 -- Damon455 Kessler503 (47 y/o M) Walpole, Massachusetts  (63561)
+1475 -- Hsiu839 Jenae263 Hoeger474 (58 y/o F) Hull, Massachusetts  (83837)
+1476 -- Ryan260 Keena534 Bradtke547 (56 y/o F) New Bedford, Massachusetts DECEASED (80777)
+1477 -- Anneliese170 Tori754 Moen819 (51 y/o F) Lynnfield, Massachusetts  (77945)
+1468 -- Sara501 Susana117 Ibarra303 (75 y/o F) Upton, Massachusetts  (106262)
+1476 -- Marcy588 Mafalda94 Feeney44 (76 y/o F) New Bedford, Massachusetts  (112184)
+1478 -- Arvilla101 Brianne669 Oberbrunner298 (53 y/o F) Boston, Massachusetts  (74828)
+1479 -- Darnell564 Schneider199 (70 y/o M) Sturbridge, Massachusetts  (98185)
+1480 -- Billy698 Jacobson885 (25 y/o M) Fall River, Massachusetts  (34784)
+1482 -- Anissa357 Harris789 (19 y/o F) Lowell, Massachusetts  (26555)
+1481 -- Wai719 Maggio310 (59 y/o F) Cohasset, Massachusetts  (84389)
+1483 -- Earle679 Witting912 (23 y/o M) Quincy, Massachusetts  (32620)
+1484 -- Raven88 Leora789 Cruickshank494 (55 y/o F) Milford, Massachusetts  (79940)
+1486 -- Sommer719 Frami345 (7 y/o F) Wellesley, Massachusetts  (9639)
+1485 -- Michaele314 Hyatt152 (55 y/o F) Granby, Massachusetts  (87717)
+1488 -- Beverlee316 McKenzie376 (11 y/o F) Plymouth, Massachusetts  (14973)
+1489 -- Audria778 Grimes165 (14 y/o F) Plymouth, Massachusetts  (19322)
+1490 -- Roderick835 Lang846 (8 y/o M) Medford, Massachusetts  (12022)
+1487 -- Harry448 Volkman526 (74 y/o M) Andover, Massachusetts  (103874)
+1491 -- Lyda594 Renee555 Lowe577 (58 y/o F) New Bedford, Massachusetts  (80119)
+1492 -- Bonita405 Hintz995 (9 y/o F) Nahant, Massachusetts  (13698)
+1494 -- Yasuko490 Nicolas769 (1 y/o F) Merrimac, Massachusetts  (1798)
+1495 -- Rosia390 Little434 (45 y/o F) Braintree, Massachusetts  (63861)
+1497 -- Vernetta697 Smith67 (13 y/o F) Mansfield Center, Massachusetts  (18399)
+1496 -- Wilma646 Jay242 Spencer878 (36 y/o F) Boston, Massachusetts  (49229)
+1493 -- Ron353 Brown30 (45 y/o M) Norwood, Massachusetts  (61412)
+1498 -- Twila243 Fritsch593 (25 y/o F) Stoughton, Massachusetts  (35167)
+1500 -- Shaun461 Waelchi213 (28 y/o M) Fall River, Massachusetts  (38772)
+1499 -- Cathryn51 Hudson301 (47 y/o F) Boston, Massachusetts  (63188)
+Records: total=1701, alive=1499, dead=202
+RNG=1500
+Clinician RNG=5643
+
+You've just generated 1701 patients! We're happy to know Synthea is helping you with your project.
+Like what we're doing? Synthea is an open-source project, and your support helps us keep building.
+Please consider ]8;;https://github.com/sponsors/synthetichealthmaking a donation]8;; (https://github.com/sponsors/synthetichealth).
+

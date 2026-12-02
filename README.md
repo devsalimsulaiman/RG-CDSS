@@ -1,7 +1,7 @@
 # RG-CDSS — Dual-Layer Knowledge Graph & Resource-Gated Sepsis Decision Support (reference implementation)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24706347.svg)](https://doi.org/10.5281/zenodo.24706347)
-Version **1.5.0** · Python ≥ 3.10 · MIT licence
+Version **1.6.0** (unreleased; latest archived release: 1.5.0) · Python ≥ 3.10 · MIT licence
 
 Companion software for the manuscript *A Dual-Layer Knowledge Graph and HL7 FHIR-Aligned Architecture for Resource-Aware Sepsis
 Decision Support: Formal Specification, Reference Implementation and Conformance Verification* (Sulaiman, Che Lah, Haron, Garba, Sulaiman, Mamman, Adamu).
@@ -28,7 +28,8 @@ and records every decision in a FHIR-style R4 audit bundle (AuditEvent, Provenan
 |---|---|
 | Algorithms 1–2 return exactly the Eq. (1) set on 12 canonical cases and on 40,000 seeded randomized cases (finite and malformed telemetry) | Clinical correctness or completeness of the rule tables (the oracle **reuses** the safety rule table) |
 | Coverage of the randomized cases by decision state, and a second, balanced generator that exercises all three states | Real-world performance, patient outcomes or usability |
-| Safety gate precedes stock lookup (instrumented check) | FHIR profile validity (bundle is FHIR-*style*, not profile-validated) |
+| Safety gate precedes stock lookup (instrumented check) | Validity against FHIR implementation-guide profiles or with a terminology server (v1.6.0 bundles pass the HL7 Validator against base R4 only) |
+| v1.6.0: 377 Synthea sepsis episodes (932 decisions) all conform to Eq. (1); incomplete records end in abstention | Performance on real or MIMIC-IV records |
 | The harness detects 18/18 injected single faults (mutation analysis) | Baseline B3 (LLM/RAG) — not implemented |
 | Per-decision computation time of the in-memory algorithm (no UI, FHIR, disk or network I/O) | End-to-end, networked or deployment latency; scalability to large formularies |
 
@@ -58,6 +59,7 @@ Windows users can double-click `install_requirements.bat` and then `run_app.bat`
 | Safety-first ordering check | same | 5a |
 | Mutation analysis (Table IV) | same | 6 |
 | Per-decision computation time (Table III) | same; run five times on an otherwise idle machine | 4a, 4b, 4c |
+| Synthea replay and HL7 FHIR Validator results (v1.6.0) | `bash run_synthea_fhir_validation.sh <tools> <work>` | `results/v1.6.0_synthea_fhir/` |
 
 The randomized generators are seeded (11 for the v1.4.0 generator, 2026 for the balanced generator), so sections 1–3, 5 and 6 are
 deterministic for a given Python version. Section 4 (timing) is machine-specific: report your own hardware and values.
