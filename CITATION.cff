@@ -21,11 +21,11 @@ authors:
   - family-names: Sulaiman
     given-names: Abdullahi Babamini
     affiliation: "Department of Obstetrics and Gynecology, Federal Medical Centre, Bida, Nigeria"
-  - family-names: Adamu
-    given-names: Shamsuddeen
-    affiliation: "Department of Computing, Universiti Teknologi PETRONAS, Malaysia"
   - family-names: Mamman
     given-names: Hussaini
+    affiliation: "Department of Computing, Universiti Teknologi PETRONAS, Malaysia"
+  - family-names: Adamu
+    given-names: Shamsuddeen
     affiliation: "Department of Computing, Universiti Teknologi PETRONAS, Malaysia"
 abstract: >-
   Non-clinical reference implementation of a resource-gated, safety-first sepsis decision-support

@@ -12,7 +12,7 @@ license = { text = "MIT" }
 authors = [
   { name = "Salim Liman Sulaiman" }, { name = "Nur Syadhila Che Lah" },
   { name = "Nazleeni Samiha Bt Haron" }, { name = "Aliyu Garba" },
-  { name = "Abdullahi Babamini Sulaiman" }, { name = "Shamsuddeen Adamu" }, { name = "Hussaini Mamman" },
+  { name = "Abdullahi Babamini Sulaiman" }, { name = "Hussaini Mamman" }, { name = "Shamsuddeen Adamu" }
 ]
 keywords = ["sepsis", "clinical decision support", "knowledge graph", "HL7 FHIR", "drug shortage", "research software"]
 dependencies = ["networkx>=3.2.1", "pandas>=2.1.0", "numpy>=1.26.0"]

@@ -9,8 +9,8 @@
     {"name": "Haron, Nazleeni Samiha", "affiliation": "Universiti Teknologi PETRONAS"},
     {"name": "Garba, Aliyu", "affiliation": "Universiti Teknologi PETRONAS; Ahmadu Bello University"},
     {"name": "Sulaiman, Abdullahi Babamini", "affiliation": "Federal Medical Centre, Bida"},
-    {"name": "Adamu, Shamsuddeen", "affiliation": "Universiti Teknologi PETRONAS"},
-    {"name": "Mamman, Hussaini", "affiliation": "Universiti Teknologi PETRONAS"}
+    {"name": "Mamman, Hussaini", "affiliation": "Universiti Teknologi PETRONAS"},
+    {"name": "Adamu, Shamsuddeen", "affiliation": "Universiti Teknologi PETRONAS"}
   ],
   "keywords": ["sepsis", "clinical decision support", "knowledge graph", "HL7 FHIR", "drug shortage", "conformance testing", "research software"],
   "license": "MIT",

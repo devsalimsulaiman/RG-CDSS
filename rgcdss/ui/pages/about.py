@@ -36,7 +36,7 @@ def render(ctx) -> None:
         st.markdown(f"Software version **{ctx.version}** · seeds 11 (v1.4.0 generator) and 2026 (balanced generator) · "
                     "archived v1.4.0 latency logs in `results/`.")
         st.markdown(C.section("How to cite"), unsafe_allow_html=True)
-        st.markdown(f"Sulaiman SL, Che Lah NS, Haron NS, Garba A, Sulaiman AB, Adamu S, Mamman H. *DL-KG & Resource-Gated Sepsis CDSS (RG-CDSS): reference "
+        st.markdown(f"Sulaiman SL, Che Lah NS, Haron NS, Garba A, Sulaiman AB, Mamman H, Adamu S. *DL-KG & Resource-Gated Sepsis CDSS (RG-CDSS): reference "
                     f"implementation*, version {ctx.version}. Zenodo; 2026. [doi:{DOI}](https://doi.org/{DOI}).")
         st.caption("Companion manuscript: A Dual-Layer Knowledge Graph and HL7 FHIR-Aligned Architecture for Resource-Aware Sepsis "
                    "Decision Support (formal specification, reference implementation and conformance verification).")
