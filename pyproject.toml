@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "rgcdss"
-version = "1.6.0"
+version = "1.6.1"
 description = "Non-clinical reference implementation of a resource-gated, safety-first sepsis decision-support specification (dual-layer knowledge graph, FHIR-style audit)."
 readme = "README.md"
 requires-python = ">=3.10"

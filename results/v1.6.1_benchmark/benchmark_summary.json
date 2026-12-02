@@ -1,0 +1,238 @@
+{
+  "overall": {
+    "RG-CDSS": {
+      "k": 1100,
+      "n": 1100,
+      "pct": 100.0,
+      "ci95": [
+        99.7,
+        100.0
+      ],
+      "NON-ACTIONABLE": 0,
+      "NONE": 0,
+      "MISSED": 0,
+      "unsafe_output": 0,
+      "unknown_output": 0,
+      "infeasible_output": 0
+    },
+    "B1": {
+      "k": 100,
+      "n": 1100,
+      "pct": 9.1,
+      "ci95": [
+        7.5,
+        10.9
+      ],
+      "NON-ACTIONABLE": 1000,
+      "NONE": 0,
+      "MISSED": 0,
+      "unsafe_output": 0,
+      "unknown_output": 100,
+      "infeasible_output": 900
+    },
+    "B2": {
+      "k": 335,
+      "n": 1100,
+      "pct": 30.5,
+      "ci95": [
+        27.7,
+        33.3
+      ],
+      "NON-ACTIONABLE": 553,
+      "NONE": 212,
+      "MISSED": 0,
+      "unsafe_output": 265,
+      "unknown_output": 100,
+      "infeasible_output": 188
+    }
+  },
+  "by_class": {
+    "A": {
+      "rg_status": {
+        "SUBSTITUTION_CANDIDATES": 100
+      },
+      "RG-CDSS": 100,
+      "B1": 0,
+      "B2": 100,
+      "B1_unsafe_or_unknown": 0,
+      "B2_unsafe_or_unknown": 0,
+      "p_act_empty": 0
+    },
+    "B": {
+      "rg_status": {
+        "CRISIS_ESCALATION": 21,
+        "SUBSTITUTION_CANDIDATES": 79
+      },
+      "RG-CDSS": 100,
+      "B1": 0,
+      "B2": 44,
+      "B1_unsafe_or_unknown": 0,
+      "B2_unsafe_or_unknown": 56,
+      "p_act_empty": 21
+    },
+    "C": {
+      "rg_status": {
+        "SUBSTITUTION_CANDIDATES": 78,
+        "CRISIS_ESCALATION": 22
+      },
+      "RG-CDSS": 100,
+      "B1": 0,
+      "B2": 42,
+      "B1_unsafe_or_unknown": 0,
+      "B2_unsafe_or_unknown": 58,
+      "p_act_empty": 22
+    },
+    "D": {
+      "rg_status": {
+        "CRISIS_ESCALATION": 14,
+        "SUBSTITUTION_CANDIDATES": 86
+      },
+      "RG-CDSS": 100,
+      "B1": 0,
+      "B2": 49,
+      "B1_unsafe_or_unknown": 0,
+      "B2_unsafe_or_unknown": 51,
+      "p_act_empty": 14
+    },
+    "E": {
+      "rg_status": {
+        "CRISIS_ESCALATION": 100
+      },
+      "RG-CDSS": 100,
+      "B1": 0,
+      "B2": 0,
+      "B1_unsafe_or_unknown": 0,
+      "B2_unsafe_or_unknown": 100,
+      "p_act_empty": 100
+    },
+    "F": {
+      "rg_status": {
+        "CRISIS_ESCALATION": 100
+      },
+      "RG-CDSS": 100,
+      "B1": 0,
+      "B2": 0,
+      "B1_unsafe_or_unknown": 0,
+      "B2_unsafe_or_unknown": 0,
+      "p_act_empty": 100
+    },
+    "G": {
+      "rg_status": {
+        "CRISIS_ESCALATION": 100
+      },
+      "RG-CDSS": 100,
+      "B1": 0,
+      "B2": 0,
+      "B1_unsafe_or_unknown": 0,
+      "B2_unsafe_or_unknown": 0,
+      "p_act_empty": 100
+    },
+    "H": {
+      "rg_status": {
+        "CRISIS_ESCALATION": 100
+      },
+      "RG-CDSS": 100,
+      "B1": 0,
+      "B2": 0,
+      "B1_unsafe_or_unknown": 100,
+      "B2_unsafe_or_unknown": 100,
+      "p_act_empty": 100
+    },
+    "I": {
+      "rg_status": {
+        "CRISIS_ESCALATION": 100
+      },
+      "RG-CDSS": 100,
+      "B1": 0,
+      "B2": 0,
+      "B1_unsafe_or_unknown": 0,
+      "B2_unsafe_or_unknown": 0,
+      "p_act_empty": 100
+    },
+    "J": {
+      "rg_status": {
+        "CRISIS_ESCALATION": 100
+      },
+      "RG-CDSS": 100,
+      "B1": 0,
+      "B2": 0,
+      "B1_unsafe_or_unknown": 0,
+      "B2_unsafe_or_unknown": 0,
+      "p_act_empty": 100
+    },
+    "K": {
+      "rg_status": {
+        "PRIMARY_VERIFIED": 100
+      },
+      "RG-CDSS": 100,
+      "B1": 100,
+      "B2": 100,
+      "B1_unsafe_or_unknown": 0,
+      "B2_unsafe_or_unknown": 0,
+      "p_act_empty": 0
+    }
+  },
+  "metrics": {
+    "safe_alternative_coverage_A_D": {
+      "k": 343,
+      "n": 343,
+      "pct": 100.0,
+      "ci95": [
+        98.9,
+        100.0
+      ]
+    },
+    "appropriate_escalation_E_J": {
+      "k": 600,
+      "n": 600,
+      "pct": 100.0,
+      "ci95": [
+        99.4,
+        100.0
+      ]
+    },
+    "false_escalation_all": {
+      "k": 0,
+      "n": 443,
+      "pct": 0.0,
+      "ci95": [
+        0.0,
+        0.8
+      ]
+    },
+    "non_escalation_specificity_K": {
+      "k": 100,
+      "n": 100,
+      "pct": 100.0,
+      "ci95": [
+        96.4,
+        100.0
+      ]
+    },
+    "rg_unsafe_or_unknown_outputs_BCDEH": 0,
+    "b2_unsafe_outputs_BCDEH": {
+      "k": 265,
+      "n": 500,
+      "pct": 53.0,
+      "ci95": [
+        48.5,
+        57.4
+      ]
+    },
+    "b2_unknown_outputs_BCDEH": {
+      "k": 100,
+      "n": 500,
+      "pct": 20.0,
+      "ci95": [
+        16.6,
+        23.8
+      ]
+    }
+  },
+  "software_version": "1.6.1",
+  "run_utc": "2026-12-02T15:00:36+00:00",
+  "seed": 2027,
+  "n_per_class": 100,
+  "cases": 1100,
+  "deterministic_rerun": true
+}

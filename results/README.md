@@ -14,4 +14,7 @@
 * `v1.6.0_synthea_fhir/` — Synthea replay (377 synthetic sepsis episodes, 932 decisions, all conforming to Eq. (1)) and HL7 FHIR
   Validator results for the v1.5.0 and v1.6.0 audit Bundles (v1.6.0: 0 errors). See its README. Archived in release 1.6.0 (doi:10.5281/zenodo.24749341).
 
+* `v1.6.1_benchmark/` — automated 1,100-case benchmark (RG-CDSS 1,100/1,100 actionable by construction; B2 30.5%, B1 9.1%) against
+  the Eq. (1) oracle; no pharmacist adjudication, no B3. See its README.
+
 To add further runs, use `python verify_extras.py --json results/<name>.json` and archive the text output alongside.

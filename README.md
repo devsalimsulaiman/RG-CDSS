@@ -1,7 +1,7 @@
 # RG-CDSS — Dual-Layer Knowledge Graph & Resource-Gated Sepsis Decision Support (reference implementation)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24749341.svg)](https://doi.org/10.5281/zenodo.24749341)
-Version **1.6.0** (Zenodo doi:10.5281/zenodo.24749341; previous release 1.5.0: doi:10.5281/zenodo.24706347) · Python ≥ 3.10 · MIT licence
+Version **1.6.1** (DOI pending; 1.6.0: doi:10.5281/zenodo.24749341; 1.5.0: doi:10.5281/zenodo.24706347) · Python ≥ 3.10 · MIT licence
 
 Companion software for the manuscript *A Dual-Layer Knowledge Graph and HL7 FHIR-Aligned Architecture for Resource-Aware Sepsis
 Decision Support: Formal Specification, Reference Implementation and Conformance Verification* (Sulaiman, Che Lah, Haron, Garba, Sulaiman, Mamman, Adamu).
@@ -59,6 +59,7 @@ Windows users can double-click `install_requirements.bat` and then `run_app.bat`
 | Safety-first ordering check | same | 5a |
 | Mutation analysis (Table IV) | same | 6 |
 | Per-decision computation time (Table III) | same; run five times on an otherwise idle machine | 4a, 4b, 4c |
+| Automated 1,100-case benchmark: RG-CDSS vs B1/B2 (v1.6.1) | `python run_benchmark.py` | `results/v1.6.1_benchmark/` |
 | Synthea replay and HL7 FHIR Validator results (v1.6.0) | `bash run_synthea_fhir_validation.sh <tools> <work>` | `results/v1.6.0_synthea_fhir/` |
 
 The randomized generators are seeded (11 for the v1.4.0 generator, 2026 for the balanced generator), so sections 1–3, 5 and 6 are

@@ -1,0 +1,29 @@
+RG-CDSS v1.6.1 benchmark: 1100 cases (100 per class A-K), seed 2027; deterministic re-run: True
+Reference standard: Eq. (1) oracle under the pinned rules (no pharmacist adjudication; B3 not implemented)
+
+Actionable (output in P_act, or escalation when P_act is empty), % [95% Clopper-Pearson CI]
+  RG-CDSS   1100/1100  100.0% [99.7-100.0]  non-actionable 0 (unsafe 0, unknown 0, infeasible 0); no output 0; missed 0
+  B1         100/1100    9.1% [7.5-10.9]  non-actionable 1000 (unsafe 0, unknown 100, infeasible 900); no output 0; missed 0
+  B2         335/1100   30.5% [27.7-33.3]  non-actionable 553 (unsafe 265, unknown 100, infeasible 188); no output 212; missed 0
+
+Per class: |P_act|=0 cases, RG-CDSS states, actionable counts (RG / B1 / B2), unsafe-or-unknown outputs (B1 / B2)
+  A: empty=  0  {'SUBSTITUTION_CANDIDATES': 100}  actionable 100/0/100  unsafe-or-unknown 0/0
+  B: empty= 21  {'CRISIS_ESCALATION': 21, 'SUBSTITUTION_CANDIDATES': 79}  actionable 100/0/44  unsafe-or-unknown 0/56
+  C: empty= 22  {'SUBSTITUTION_CANDIDATES': 78, 'CRISIS_ESCALATION': 22}  actionable 100/0/42  unsafe-or-unknown 0/58
+  D: empty= 14  {'CRISIS_ESCALATION': 14, 'SUBSTITUTION_CANDIDATES': 86}  actionable 100/0/49  unsafe-or-unknown 0/51
+  E: empty=100  {'CRISIS_ESCALATION': 100}  actionable 100/0/0  unsafe-or-unknown 0/100
+  F: empty=100  {'CRISIS_ESCALATION': 100}  actionable 100/0/0  unsafe-or-unknown 0/0
+  G: empty=100  {'CRISIS_ESCALATION': 100}  actionable 100/0/0  unsafe-or-unknown 0/0
+  H: empty=100  {'CRISIS_ESCALATION': 100}  actionable 100/0/0  unsafe-or-unknown 100/100
+  I: empty=100  {'CRISIS_ESCALATION': 100}  actionable 100/0/0  unsafe-or-unknown 0/0
+  J: empty=100  {'CRISIS_ESCALATION': 100}  actionable 100/0/0  unsafe-or-unknown 0/0
+  K: empty=  0  {'PRIMARY_VERIFIED': 100}  actionable 100/100/100  unsafe-or-unknown 0/0
+
+Pre-specified metrics (RG-CDSS):
+  safe_alternative_coverage_A_D: {'k': 343, 'n': 343, 'pct': 100.0, 'ci95': [98.9, 100.0]}
+  appropriate_escalation_E_J: {'k': 600, 'n': 600, 'pct': 100.0, 'ci95': [99.4, 100.0]}
+  false_escalation_all: {'k': 0, 'n': 443, 'pct': 0.0, 'ci95': [0.0, 0.8]}
+  non_escalation_specificity_K: {'k': 100, 'n': 100, 'pct': 100.0, 'ci95': [96.4, 100.0]}
+  rg_unsafe_or_unknown_outputs_BCDEH: 0
+  b2_unsafe_outputs_BCDEH: {'k': 265, 'n': 500, 'pct': 53.0, 'ci95': [48.5, 57.4]}
+  b2_unknown_outputs_BCDEH: {'k': 100, 'n': 500, 'pct': 20.0, 'ci95': [16.6, 23.8]}

@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.6.1 — prepared 2026-12-02 (DOI pending)
+
+Decision logic is **unchanged** (all earlier results reproduce).
+- `rgcdss/benchmark.py`, `run_benchmark.py`: automated part of the pre-specified 1,100-case benchmark (100 parameterized cases per
+  scenario class A–K, seed 2027) comparing RG-CDSS, B1 and B2 against the Eq. (1) oracle, with exact Clopper–Pearson intervals.
+  No pharmacist adjudication; B3 (LLM) not implemented. Results in `results/v1.6.1_benchmark/`.
+- Tests: `tests/test_benchmark.py` (63 tests in total).
+
 ## 1.6.0 — 2026-12-02 (Zenodo doi:10.5281/zenodo.24749341)
 
 Decision logic is **unchanged** from 1.5.0 (byte-identical decisions on the Synthea cohort; all 1.5.0 tests still pass).
