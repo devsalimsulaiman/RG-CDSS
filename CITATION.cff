@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "DL-KG & Resource-Gated Sepsis CDSS (RG-CDSS): reference implementation"
-version: "1.5.0"
+version: "1.6.0"
 type: software
 license: MIT
 authors:
@@ -40,6 +40,6 @@ keywords:
   - HL7 FHIR
   - drug shortage
   - conformance testing
-doi: 10.5281/zenodo.24706347
-date-released: "2026-12-01"
+doi: 10.5281/zenodo.24749341
+date-released: "2026-12-02"
 repository-code: "https://github.com/devsalimsulaiman/RG-CDSS"

@@ -5,7 +5,7 @@ import streamlit as st
 
 from rgcdss.ui import components as C
 
-DOI = "10.5281/zenodo.24706347"
+DOI = "10.5281/zenodo.24749341"  # version 1.6.0 (version 1.5.0: 10.5281/zenodo.24706347)
 
 
 def render(ctx) -> None:

@@ -3,7 +3,8 @@
 > **Status (2026-12-01):** v1.5.0 released on Zenodo, version DOI 10.5281/zenodo.24706347 (repository devsalimsulaiman/RG-CDSS).
 > Steps 1–6 are done; DOI inserted in README, CITATION.cff, the About page and the manuscript. Remaining: step 8 after acceptance.
 
-> **Next release, 1.6.0 (prepared 2026-12-02, not yet released):** FHIR mapper fix + Synthea replay + HL7 validator results
+> **1.6.0 released 2026-12-02 on Zenodo, version DOI 10.5281/zenodo.24749341** (metadata files updated afterwards; no code change).
+> Original plan: FHIR mapper fix + Synthea replay + HL7 validator results
 > (`results/v1.6.0_synthea_fhir/`). To release: push to GitHub, set `version`/`date-released` in `CITATION.cff` and `.zenodo.json`
 > to 1.6.0, publish a GitHub release `v1.6.0` (Zenodo issues a new version DOI), then cite that DOI for the Synthea/FHIR results in
 > the paper. Until then the paper cites the results as "version 1.6.0, development repository".

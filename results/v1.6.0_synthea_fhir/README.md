@@ -8,9 +8,9 @@ Two checks that need no clinicians and no real patient data:
    HL7 FHIR Validator against the base FHIR R4 (4.0.1) specification, once with the archived v1.5.0 mapper and once with the
    corrected v1.6.0 mapper.
 
-These results belong to version **1.6.0** (not yet released). The decision code (`safety.py`, `algorithms.py`, scenarios, tiers)
+These results belong to version **1.6.0** (Zenodo doi:10.5281/zenodo.24749341). The decision code (`safety.py`, `algorithms.py`, scenarios, tiers)
 is unchanged from 1.5.0: the decision files produced by the two versions are byte-identical (`cmp` on `decisions.csv`). Only
-`rgcdss/fhir.py` changed. The archived Zenodo release 10.5281/zenodo.24706347 is 1.5.0 and does not contain this folder.
+`rgcdss/fhir.py` changed. Version 1.5.0 (doi:10.5281/zenodo.24706347) does not contain this folder.
 
 ## How to reproduce
 

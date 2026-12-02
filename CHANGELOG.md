@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.6.0 — unreleased (prepared 2026-12-02)
+## 1.6.0 — 2026-12-02 (Zenodo doi:10.5281/zenodo.24749341)
 
 Decision logic is **unchanged** from 1.5.0 (byte-identical decisions on the Synthea cohort; all 1.5.0 tests still pass).
 
